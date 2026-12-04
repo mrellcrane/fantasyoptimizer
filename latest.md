@@ -2,7 +2,7 @@
 
 **Live run.** Moves below were sent to ESPN.
 
-**Elliott Eats Everyone** is 6-6. Playoff odds **30.8%**, title odds **7.0%**, projected 7.1 wins.
+**Elliott Eats Everyone** is 6-6. Playoff odds **30.8%**, title odds **6.9%**, projected 7.1 wins.
 
 ## Lineup check
 
@@ -31,7 +31,7 @@
 | BE | Ashton Jeanty (RB) | LV |  | BYE | 17.3 | ~15.0 | 15.0 | 13 |
 | BE | Bo Nix (QB) | DEN |  | 15.1 | 15.8 | ~14.7 | 14.7 | 10 |
 | BE | Cowboys D/ST (D/ST) | DAL |  | 4.8 | BYE | ~3.6 | 3.6 | 14 |
-| BE | David Montgomery (RB) | HOU | Questionable | 9.4 | 10.4 | ~10.2 | 10.2 | 8 |
+| BE | David Montgomery (RB) | HOU |  | 9.4 | 10.4 | ~10.2 | 10.2 | 8 |
 | BE | Geno Smith (QB) | NYJ |  | BYE | 14.2 | ~13.0 | 13.0 | 13 |
 | BE | Lamar Jackson (QB) | BAL | Injury Reserve | BYE | 0.0 | ~0.0 | 15.8 | 13 |
 | BE | Will Reichard (K) | MIN |  | 9.7 | 9.3 | ~8.8 | 8.8 | 6 |
@@ -61,15 +61,15 @@ _Would start = weeks he'd make your best lineup if you added him._
 | QB | Baker Mayfield | TB | FA | 16.5 | 14.7 | ~14.0 | 14.0 | 10 | 28% | 0 of 6 |
 | QB | Drake Maye | NE | FA, Out | 0.0 | 0.0 | ~18.4 | 18.4 | 11 | 66% | 4 of 6 |
 | QB | Justin Herbert | LAC | FA, Questionable | 12.6 | 16.1 | ~13.4 | 13.4 | 7 | 31% | 1 of 6 (wk 14) |
-| RB | Devin Singletary | NYG | FA | 13.0 | 3.4 | ~8.4 | 8.4 | 8 | 20% | 1 of 6 (wk 13) |
+| RB | Devin Singletary | NYG | FA | 13.0 | 3.4 | ~8.4 | 8.4 | 8 | 21% | 1 of 6 (wk 13) |
 | RB | Dylan Sampson | CLE | FA | 9.5 | 10.2 | ~7.8 | 7.8 | 11 | 33% | 0 of 6 |
 | RB | Samaje Perine | CIN | FA | 9.0 | 8.0 | ~7.2 | 7.2 | 6 | 31% | 0 of 6 |
 | WR | Jakobi Meyers | JAX | FA | 13.1 | 10.3 | ~10.5 | 10.5 | 7 | 82% | 1 of 6 (wk 13) |
 | WR | DK Metcalf | PIT | FA | 10.3 | 9.8 | ~10.0 | 10.0 | 9 | 85% | 1 of 6 (wk 13) |
 | WR | Khalil Shakir | BUF | FA | 10.4 | 9.8 | ~9.5 | 9.5 | 7 | 67% | 1 of 6 (wk 13) |
 | TE | Dalton Kincaid | BUF | FA | 8.0 | 7.6 | ~8.8 | 8.8 | 7 | 75% | 0 of 6 |
-| TE | Dallas Goedert | PHI | FA, Out | 0.0 | 7.4 | ~9.0 | 9.0 | 10 | 65% | 0 of 6 |
-| TE | Dalton Schultz | HOU | FA | 8.1 | 7.4 | ~7.6 | 7.6 | 8 | 30% | 0 of 6 |
+| TE | Dallas Goedert | PHI | FA, Out | 0.0 | 7.4 | ~9.0 | 9.0 | 10 | 64% | 0 of 6 |
+| TE | Dalton Schultz | HOU | FA | 8.1 | 7.4 | ~7.6 | 7.6 | 8 | 31% | 0 of 6 |
 | DT | Jeffery Simmons | CHI | FA | 10.9 | 10.5 | ~10.1 | 10.1 | 10 | 61% | 0 of 6 |
 | DT | Tommy Togiai | HOU | FA | 9.4 | 9.6 | ~9.3 | 9.3 | 8 | 16% | 0 of 6 |
 | DT | Jalen Redmond | MIN | FA | 8.6 | 8.4 | ~8.0 | 8.0 | 6 | 16% | 0 of 6 |
@@ -99,12 +99,12 @@ _Would start = weeks he'd make your best lineup if you added him._
 
 | Team | Record | Proj. wins | Playoffs | Title |
 |---|---|---:|---:|---:|
-| Team Leigh | 8-4 | 9.3 | 97.5% | 35.0% |
+| Team Leigh | 8-4 | 9.3 | 97.4% | 35.0% |
 | Kat's Top-Notch Team | 10-2 | 10.9 | 100.0% | 26.2% |
 | C-Hawks | 7-5 | 8.1 | 84.6% | 18.3% |
-| Dabob Dungies | 7-5 | 8.4 | 74.1% | 10.9% |
-| **Elliott Eats Everyone** | 6-6 | 7.1 | 30.8% | 7.0% |
-| The (Jordan) Love Train | 6-6 | 7.0 | 12.3% | 2.5% |
+| Dabob Dungies | 7-5 | 8.4 | 74.0% | 10.9% |
+| **Elliott Eats Everyone** | 6-6 | 7.1 | 30.8% | 6.9% |
+| The (Jordan) Love Train | 6-6 | 7.0 | 12.8% | 2.5% |
 | Cheeseball Champ | 5-7 | 6.1 | 0.6% | 0.1% |
 | Marcus's Magnificent Team | 3-9 | 3.8 | 0.0% | 0.0% |
 | Alexandra's Halftime Show  | 5-7 | 5.6 | 0.0% | 0.0% |
