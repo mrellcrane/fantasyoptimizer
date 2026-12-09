@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T00:49:02+00:00",
+ "generated_at": "2026-12-09T18:40:35+00:00",
  "league": {
   "id": 473811221,
   "name": "ScreamStream 2024 League",
@@ -17,8 +17,8 @@
    "ties": 0.0,
    "points_for": 1901.1399999999999,
    "playoff_odds": 1.0,
-   "title_odds": 0.2655,
-   "projected_wins": 9.43
+   "title_odds": 0.267,
+   "projected_wins": 9.55
   },
   {
    "id": 2,
@@ -29,7 +29,7 @@
    "points_for": 1746.28,
    "playoff_odds": 0.0,
    "title_odds": 0.0,
-   "projected_wins": 4.51
+   "projected_wins": 4.46
   },
   {
    "id": 3,
@@ -49,9 +49,9 @@
    "losses": 6.0,
    "ties": 0.0,
    "points_for": 1961.26,
-   "playoff_odds": 0.5282,
-   "title_odds": 0.148,
-   "projected_wins": 7.48
+   "playoff_odds": 0.5515,
+   "title_odds": 0.1522,
+   "projected_wins": 7.49
   },
   {
    "id": 5,
@@ -60,9 +60,9 @@
    "losses": 6.0,
    "ties": 0.0,
    "points_for": 1875.8600000000001,
-   "playoff_odds": 0.2983,
-   "title_odds": 0.0537,
-   "projected_wins": 7.57
+   "playoff_odds": 0.2335,
+   "title_odds": 0.0435,
+   "projected_wins": 7.45
   },
   {
    "id": 6,
@@ -72,7 +72,7 @@
    "ties": 0.0,
    "points_for": 2003.2799999999997,
    "playoff_odds": 1.0,
-   "title_odds": 0.252,
+   "title_odds": 0.25,
    "projected_wins": 8.75
   },
   {
@@ -83,8 +83,8 @@
    "ties": 0.0,
    "points_for": 1973.6799999999998,
    "playoff_odds": 1.0,
-   "title_odds": 0.2542,
-   "projected_wins": 10.52
+   "title_odds": 0.2545,
+   "projected_wins": 10.51
   },
   {
    "id": 8,
@@ -95,7 +95,7 @@
    "points_for": 1792.5999999999997,
    "playoff_odds": 0.0,
    "title_odds": 0.0,
-   "projected_wins": 5.49
+   "projected_wins": 5.54
   },
   {
    "id": 9,
@@ -106,7 +106,7 @@
    "points_for": 1707.0199999999998,
    "playoff_odds": 0.0,
    "title_odds": 0.0,
-   "projected_wins": 3.24
+   "projected_wins": 3.25
   },
   {
    "id": 10,
@@ -115,45 +115,42 @@
    "losses": 6.0,
    "ties": 0.0,
    "points_for": 1768.9799999999998,
-   "playoff_odds": 0.1735,
-   "title_odds": 0.0265,
-   "projected_wins": 7.76
+   "playoff_odds": 0.215,
+   "title_odds": 0.0328,
+   "projected_wins": 7.75
   }
  ],
  "asked_trade": null,
  "lineup_check": {
   "week": 14,
-  "best_points": 145.3,
-  "gain": 5.6,
-  "swaps": [
-   {
-    "start": "Ashton Jeanty",
-    "sit": "Travis Etienne Jr."
-   },
-   {
-    "start": "Will Reichard",
-    "sit": "Dominic Zvada"
-   }
-  ],
+  "best_points": 146.4,
+  "gain": 0.0,
+  "swaps": [],
   "next_week": 15,
   "holes": []
  },
- "moves": [
-  {
-   "kind": "lineup",
-   "summary": "Lineup (+5.6 projected pts this week): start Ashton Jeanty over Travis Etienne Jr.; start Will Reichard over Dominic Zvada",
-   "why": "",
-   "pitch": "",
-   "status": "SENT",
-   "response": "EXECUTED"
-  }
- ],
+ "moves": [],
  "pickup_ideas": [
   {
    "add": "Jacob Rodriguez",
    "drop": null,
    "season_points": 16.7,
-   "title_odds": 2.225000000000002,
+   "title_odds": 1.9250000000000016,
+   "waiver": false,
+   "start_weeks": [
+    14,
+    16,
+    17,
+    18
+   ],
+   "patch": false,
+   "wait": false
+  },
+  {
+   "add": "Payton Wilson",
+   "drop": null,
+   "season_points": 11.6,
+   "title_odds": 1.4500000000000013,
    "waiver": true,
    "start_weeks": [
     14,
@@ -168,8 +165,8 @@
    "add": "Barrett Carter",
    "drop": null,
    "season_points": 5.4,
-   "title_odds": 1.0250000000000008,
-   "waiver": true,
+   "title_odds": 0.9750000000000009,
+   "waiver": false,
    "start_weeks": [
     14,
     16,
@@ -183,8 +180,8 @@
    "add": "Cedric Gray",
    "drop": null,
    "season_points": 5.2,
-   "title_odds": 1.1250000000000009,
-   "waiver": true,
+   "title_odds": 1.0000000000000009,
+   "waiver": false,
    "start_weeks": [
     14
    ],
@@ -195,8 +192,8 @@
    "add": "Quay Walker",
    "drop": null,
    "season_points": 4.8,
-   "title_odds": 0.8000000000000007,
-   "waiver": true,
+   "title_odds": 0.7000000000000006,
+   "waiver": false,
    "start_weeks": [
     14,
     16,
@@ -210,8 +207,8 @@
    "add": "CJ Allen",
    "drop": null,
    "season_points": 4.1,
-   "title_odds": 1.050000000000001,
-   "waiver": true,
+   "title_odds": 0.8250000000000007,
+   "waiver": false,
    "start_weeks": [
     14
    ],
@@ -222,8 +219,8 @@
    "add": "Sonny Styles",
    "drop": null,
    "season_points": 3.3,
-   "title_odds": 0.7000000000000006,
-   "waiver": true,
+   "title_odds": 0.6000000000000005,
+   "waiver": false,
    "start_weeks": [
     14,
     16,
@@ -237,8 +234,8 @@
    "add": "Drue Tranquill",
    "drop": null,
    "season_points": 3.1,
-   "title_odds": 0.7500000000000007,
-   "waiver": true,
+   "title_odds": 0.6750000000000006,
+   "waiver": false,
    "start_weeks": [
     14,
     16,
@@ -252,8 +249,8 @@
    "add": "Tress Way",
    "drop": null,
    "season_points": 2.2,
-   "title_odds": 0.3250000000000003,
-   "waiver": true,
+   "title_odds": 0.37500000000000033,
+   "waiver": false,
    "start_weeks": [
     14,
     15,
@@ -265,23 +262,11 @@
    "wait": false
   },
   {
-   "add": "Kaden Elliss",
-   "drop": null,
-   "season_points": 2.0,
-   "title_odds": 0.5250000000000005,
-   "waiver": true,
-   "start_weeks": [
-    14
-   ],
-   "patch": false,
-   "wait": false
-  },
-  {
    "add": "AJ Cole",
    "drop": null,
    "season_points": 1.5,
-   "title_odds": 0.20000000000000018,
-   "waiver": true,
+   "title_odds": 0.2250000000000002,
+   "waiver": false,
    "start_weeks": [
     14,
     15,
@@ -296,10 +281,22 @@
    "add": "Kyle Hamilton",
    "drop": null,
    "season_points": 0.9,
-   "title_odds": 0.20000000000000018,
-   "waiver": true,
+   "title_odds": 0.30000000000000027,
+   "waiver": false,
    "start_weeks": [
     14
+   ],
+   "patch": true,
+   "wait": false
+  },
+  {
+   "add": "Anthony Richardson Sr.",
+   "drop": null,
+   "season_points": 0.8,
+   "title_odds": 0.10000000000000009,
+   "waiver": false,
+   "start_weeks": [
+    15
    ],
    "patch": true,
    "wait": false
@@ -308,29 +305,17 @@
    "add": "Jack Fox",
    "drop": null,
    "season_points": 0.8,
-   "title_odds": 0.1250000000000001,
-   "waiver": true,
+   "title_odds": 0.10000000000000009,
+   "waiver": false,
    "start_weeks": [
     15
-   ],
-   "patch": true,
-   "wait": false
-  },
-  {
-   "add": "Evan Williams",
-   "drop": null,
-   "season_points": 0.6,
-   "title_odds": 0.15000000000000013,
-   "waiver": true,
-   "start_weeks": [
-    14
    ],
    "patch": true,
    "wait": false
   }
  ],
  "streaming": {
-  "D/ST": 7.38
+  "D/ST": 7.19
  },
  "pending_offers": [],
  "trade_ideas": [],
@@ -365,7 +350,7 @@
    "season_points": 221.1,
    "season_avg": 18.425,
    "bye": 7,
-   "percent_rostered": 99.72
+   "percent_rostered": 99.88
   },
   {
    "id": 4241389,
@@ -373,7 +358,7 @@
    "position": "WR",
    "nfl_team": "DAL",
    "fantasy_team": "Team Leigh",
-   "slot": "WR",
+   "slot": "BE",
    "status": "ONTEAM",
    "injury": "QUESTIONABLE",
    "locked": false,
@@ -396,7 +381,7 @@
    "season_points": 293.5,
    "season_avg": 22.576923076923077,
    "bye": 14,
-   "percent_rostered": 99.78
+   "percent_rostered": 99.86
   },
   {
    "id": 4596448,
@@ -427,7 +412,7 @@
    "season_points": 228.6,
    "season_avg": 19.05,
    "bye": 10,
-   "percent_rostered": 99.03
+   "percent_rostered": 99.16
   },
   {
    "id": 3915416,
@@ -458,7 +443,7 @@
    "season_points": 115.0,
    "season_avg": 11.5,
    "bye": 7,
-   "percent_rostered": 94.01
+   "percent_rostered": 93.5
   },
   {
    "id": 4569987,
@@ -489,7 +474,7 @@
    "season_points": 172.1,
    "season_avg": 14.341666666666669,
    "bye": 9,
-   "percent_rostered": 95.1
+   "percent_rostered": 94.68
   },
   {
    "id": 4036378,
@@ -497,7 +482,7 @@
    "position": "QB",
    "nfl_team": "GB",
    "fantasy_team": "Team Leigh",
-   "slot": "BE",
+   "slot": "QB",
    "status": "ONTEAM",
    "injury": "ACTIVE",
    "locked": false,
@@ -507,7 +492,7 @@
      "source": "espn"
     },
     "15": {
-     "points": 18.86,
+     "points": 18.87,
      "source": "espn"
     },
     "16": {
@@ -520,7 +505,7 @@
    "season_points": 230.2,
    "season_avg": 19.183333333333334,
    "bye": 11,
-   "percent_rostered": 88.35
+   "percent_rostered": 88.14
   },
   {
    "id": -16016,
@@ -551,7 +536,7 @@
    "season_points": 129.0,
    "season_avg": 10.75,
    "bye": 6,
-   "percent_rostered": 89.73
+   "percent_rostered": 90.63
   },
   {
    "id": 4688813,
@@ -559,7 +544,7 @@
    "position": "WR",
    "nfl_team": "KC",
    "fantasy_team": "Team Leigh",
-   "slot": "BE",
+   "slot": "WR",
    "status": "ONTEAM",
    "injury": "ACTIVE",
    "locked": false,
@@ -582,7 +567,7 @@
    "season_points": 121.2,
    "season_avg": 9.323076923076924,
    "bye": 5,
-   "percent_rostered": 73.61
+   "percent_rostered": 77.07
   },
   {
    "id": 4036133,
@@ -613,7 +598,7 @@
    "season_points": 130.4,
    "season_avg": 11.854545454545455,
    "bye": 6,
-   "percent_rostered": 91.58
+   "percent_rostered": 91.94
   },
   {
    "id": 4870998,
@@ -644,7 +629,7 @@
    "season_points": 238.0,
    "season_avg": 21.636363636363637,
    "bye": 10,
-   "percent_rostered": 60.58
+   "percent_rostered": 59.23
   },
   {
    "id": 3953687,
@@ -652,7 +637,7 @@
    "position": "K",
    "nfl_team": "DAL",
    "fantasy_team": "Team Leigh",
-   "slot": "K",
+   "slot": "BE",
    "status": "ONTEAM",
    "injury": "ACTIVE",
    "locked": false,
@@ -675,7 +660,7 @@
    "season_points": 117.0,
    "season_avg": 9.0,
    "bye": 14,
-   "percent_rostered": 97.57
+   "percent_rostered": 92.68
   },
   {
    "id": 4426348,
@@ -683,7 +668,7 @@
    "position": "QB",
    "nfl_team": "WSH",
    "fantasy_team": "Team Leigh",
-   "slot": "QB",
+   "slot": "BE",
    "status": "ONTEAM",
    "injury": "QUESTIONABLE",
    "locked": false,
@@ -706,7 +691,7 @@
    "season_points": 160.52,
    "season_avg": 16.052,
    "bye": 7,
-   "percent_rostered": 96.42
+   "percent_rostered": 94.28
   },
   {
    "id": 3117251,
@@ -737,7 +722,7 @@
    "season_points": 271.1,
    "season_avg": 22.59166666666667,
    "bye": 8,
-   "percent_rostered": 99.82
+   "percent_rostered": 99.91
   },
   {
    "id": 4239993,
@@ -768,38 +753,7 @@
    "season_points": 183.7,
    "season_avg": 18.369999999999997,
    "bye": 6,
-   "percent_rostered": 98.46
-  },
-  {
-   "id": 4361652,
-   "name": "Payton Wilson",
-   "position": "LB",
-   "nfl_team": "PIT",
-   "fantasy_team": "Team Leigh",
-   "slot": "BE",
-   "status": "ONTEAM",
-   "injury": "ACTIVE",
-   "locked": false,
-   "projections": {
-    "14": {
-     "points": 18.93,
-     "source": "espn"
-    },
-    "15": {
-     "points": 18.58,
-     "source": "espn"
-    },
-    "16": {
-     "points": 17.62,
-     "source": "bot"
-    }
-   },
-   "ros_per_game": 17.62,
-   "ros_points": 126.1,
-   "season_points": 238.0,
-   "season_avg": 19.833333333333332,
-   "bye": 9,
-   "percent_rostered": 38.65
+   "percent_rostered": 98.42
   },
   {
    "id": 3126368,
@@ -830,7 +784,7 @@
    "season_points": 27.0,
    "season_avg": 2.25,
    "bye": 7,
-   "percent_rostered": 59.31
+   "percent_rostered": 56.76
   },
   {
    "id": -16034,
@@ -861,7 +815,7 @@
    "season_points": 66.0,
    "season_avg": 5.5,
    "bye": 8,
-   "percent_rostered": 81.17
+   "percent_rostered": 78.31
   },
   {
    "id": 4360635,
@@ -879,7 +833,7 @@
      "source": "espn"
     },
     "15": {
-     "points": 8.84,
+     "points": 8.82,
      "source": "espn"
     },
     "16": {
@@ -892,7 +846,38 @@
    "season_points": 73.9,
    "season_avg": 7.390000000000001,
    "bye": 7,
-   "percent_rostered": 69.96
+   "percent_rostered": 65.51
+  },
+  {
+   "id": 4689936,
+   "name": "Jake Bates",
+   "position": "K",
+   "nfl_team": "DET",
+   "fantasy_team": "Team Leigh",
+   "slot": "K",
+   "status": "ONTEAM",
+   "injury": "ACTIVE",
+   "locked": false,
+   "projections": {
+    "14": {
+     "points": 11.08,
+     "source": "espn"
+    },
+    "15": {
+     "points": 9.21,
+     "source": "espn"
+    },
+    "16": {
+     "points": 8.89,
+     "source": "bot"
+    }
+   },
+   "ros_per_game": 8.89,
+   "ros_points": 64.9,
+   "season_points": 109.0,
+   "season_avg": 9.083333333333334,
+   "bye": 6,
+   "percent_rostered": 71.91
   },
   {
    "id": 4374302,
@@ -923,7 +908,7 @@
    "season_points": 233.8,
    "season_avg": 19.483333333333334,
    "bye": 6,
-   "percent_rostered": 99.71
+   "percent_rostered": 99.9
   },
   {
    "id": 4362238,
@@ -954,7 +939,7 @@
    "season_points": 156.6,
    "season_avg": 13.049999999999999,
    "bye": 6,
-   "percent_rostered": 97.6
+   "percent_rostered": 97.14
   },
   {
    "id": 4361579,
@@ -985,7 +970,7 @@
    "season_points": 232.3,
    "season_avg": 17.869230769230768,
    "bye": 14,
-   "percent_rostered": 99.23
+   "percent_rostered": 99.12
   },
   {
    "id": 4431459,
@@ -1016,7 +1001,7 @@
    "season_points": 104.0,
    "season_avg": 10.4,
    "bye": 13,
-   "percent_rostered": 88.59
+   "percent_rostered": 90.06
   },
   {
    "id": 4569465,
@@ -1047,7 +1032,7 @@
    "season_points": 118.5,
    "season_avg": 16.928571428571427,
    "bye": 6,
-   "percent_rostered": 27.45
+   "percent_rostered": 27.48
   },
   {
    "id": 4701936,
@@ -1057,7 +1042,7 @@
    "fantasy_team": "Marcus's Magnificent Team",
    "slot": "BE",
    "status": "ONTEAM",
-   "injury": "ACTIVE",
+   "injury": "QUESTIONABLE",
    "locked": false,
    "projections": {
     "14": {
@@ -1074,11 +1059,11 @@
     }
    },
    "ros_per_game": 13.73,
-   "ros_points": 105.5,
+   "ros_points": 100.1,
    "season_points": 208.4,
    "season_avg": 17.366666666666667,
    "bye": 11,
-   "percent_rostered": 97.19
+   "percent_rostered": 97.38
   },
   {
    "id": 4685720,
@@ -1109,7 +1094,7 @@
    "season_points": 213.0,
    "season_avg": 17.75,
    "bye": 5,
-   "percent_rostered": 69.22
+   "percent_rostered": 72.21
   },
   {
    "id": 3150744,
@@ -1140,7 +1125,7 @@
    "season_points": 112.0,
    "season_avg": 9.333333333333334,
    "bye": 10,
-   "percent_rostered": 35.37
+   "percent_rostered": 33.72
   },
   {
    "id": 4711533,
@@ -1171,7 +1156,7 @@
    "season_points": 127.7,
    "season_avg": 10.641666666666667,
    "bye": 6,
-   "percent_rostered": 88.72
+   "percent_rostered": 87.71
   },
   {
    "id": 4567750,
@@ -1202,7 +1187,7 @@
    "season_points": 112.9,
    "season_avg": 11.290000000000001,
    "bye": 10,
-   "percent_rostered": 91.62
+   "percent_rostered": 91.31
   },
   {
    "id": -16003,
@@ -1233,7 +1218,7 @@
    "season_points": 95.0,
    "season_avg": 7.916666666666667,
    "bye": 10,
-   "percent_rostered": 46.21
+   "percent_rostered": 70.58
   },
   {
    "id": 4362851,
@@ -1264,7 +1249,7 @@
    "season_points": 245.5,
    "season_avg": 20.458333333333332,
    "bye": 11,
-   "percent_rostered": 87.32
+   "percent_rostered": 86.35
   },
   {
    "id": 4360689,
@@ -1295,7 +1280,7 @@
    "season_points": 185.12,
    "season_avg": 16.829090909090908,
    "bye": 8,
-   "percent_rostered": 38.82
+   "percent_rostered": 36.68
   },
   {
    "id": 4047646,
@@ -1326,7 +1311,7 @@
    "season_points": 23.8,
    "season_avg": 5.95,
    "bye": 11,
-   "percent_rostered": 68.49
+   "percent_rostered": 67.56
   },
   {
    "id": 4373626,
@@ -1357,7 +1342,7 @@
    "season_points": 132.8,
    "season_avg": 10.215384615384616,
    "bye": 14,
-   "percent_rostered": 68.61
+   "percent_rostered": 67.79
   },
   {
    "id": 4608820,
@@ -1388,7 +1373,7 @@
    "season_points": 44.0,
    "season_avg": 3.6666666666666665,
    "bye": 6,
-   "percent_rostered": 14.65
+   "percent_rostered": 17.02
   },
   {
    "id": -16009,
@@ -1419,7 +1404,7 @@
    "season_points": 83.0,
    "season_avg": 6.916666666666667,
    "bye": 11,
-   "percent_rostered": 52.82
+   "percent_rostered": 43.72
   },
   {
    "id": 3124679,
@@ -1450,7 +1435,7 @@
    "season_points": 124.0,
    "season_avg": 10.333333333333334,
    "bye": 13,
-   "percent_rostered": 15.26
+   "percent_rostered": 26.69
   },
   {
    "id": 4950400,
@@ -1481,7 +1466,7 @@
    "season_points": 227.5,
    "season_avg": 18.958333333333332,
    "bye": 8,
-   "percent_rostered": 76.6
+   "percent_rostered": 76.59
   },
   {
    "id": 4567048,
@@ -1512,7 +1497,7 @@
    "season_points": 215.4,
    "season_avg": 23.93333333333333,
    "bye": 5,
-   "percent_rostered": 99.74
+   "percent_rostered": 99.86
   },
   {
    "id": 4882093,
@@ -1543,7 +1528,7 @@
    "season_points": 155.8,
    "season_avg": 15.579999999999998,
    "bye": 7,
-   "percent_rostered": 94.47
+   "percent_rostered": 94.33
   },
   {
    "id": 3728281,
@@ -1551,7 +1536,7 @@
    "position": "LB",
    "nfl_team": "MIN",
    "fantasy_team": "Alexandra's Halftime Show ",
-   "slot": "BE",
+   "slot": "DP",
    "status": "ONTEAM",
    "injury": "QUESTIONABLE",
    "locked": false,
@@ -1574,7 +1559,7 @@
    "season_points": 191.5,
    "season_avg": 21.27777777777778,
    "bye": 6,
-   "percent_rostered": 76.83
+   "percent_rostered": 78.3
   },
   {
    "id": 4432620,
@@ -1582,7 +1567,7 @@
    "position": "WR",
    "nfl_team": "JAX",
    "fantasy_team": "Alexandra's Halftime Show ",
-   "slot": "IR",
+   "slot": "WR",
    "status": "ONTEAM",
    "injury": "QUESTIONABLE",
    "locked": false,
@@ -1605,7 +1590,7 @@
    "season_points": 158.1,
    "season_avg": 15.809999999999999,
    "bye": 7,
-   "percent_rostered": 95.81
+   "percent_rostered": 96.01
   },
   {
    "id": 4572680,
@@ -1623,7 +1608,7 @@
      "source": "espn"
     },
     "15": {
-     "points": 8.57,
+     "points": 8.56,
      "source": "espn"
     },
     "16": {
@@ -1636,7 +1621,7 @@
    "season_points": 104.4,
    "season_avg": 8.700000000000001,
    "bye": 11,
-   "percent_rostered": 88.3
+   "percent_rostered": 86.71
   },
   {
    "id": 4431611,
@@ -1650,7 +1635,7 @@
    "locked": false,
    "projections": {
     "14": {
-     "points": 18.77,
+     "points": 18.78,
      "source": "espn"
     },
     "15": {
@@ -1667,38 +1652,7 @@
    "season_points": 171.14,
    "season_avg": 19.015555555555554,
    "bye": 10,
-   "percent_rostered": 90.69
-  },
-  {
-   "id": 4876017,
-   "name": "Carson Schwesinger",
-   "position": "LB",
-   "nfl_team": "CLE",
-   "fantasy_team": "Alexandra's Halftime Show ",
-   "slot": "DP",
-   "status": "ONTEAM",
-   "injury": "INJURY_RESERVE",
-   "locked": false,
-   "projections": {
-    "14": {
-     "points": 0.0,
-     "source": "espn"
-    },
-    "15": {
-     "points": 0.0,
-     "source": "espn"
-    },
-    "16": {
-     "points": 0.0,
-     "source": "bot"
-    }
-   },
-   "ros_per_game": 21.38,
-   "ros_points": 16.0,
-   "season_points": 256.5,
-   "season_avg": 21.375,
-   "bye": 11,
-   "percent_rostered": 86.66
+   "percent_rostered": 91.32
   },
   {
    "id": 4571557,
@@ -1706,7 +1660,7 @@
    "position": "K",
    "nfl_team": "IND",
    "fantasy_team": "Alexandra's Halftime Show ",
-   "slot": "BE",
+   "slot": "K",
    "status": "ONTEAM",
    "injury": "ACTIVE",
    "locked": false,
@@ -1729,7 +1683,7 @@
    "season_points": 133.0,
    "season_avg": 11.083333333333334,
    "bye": 13,
-   "percent_rostered": 51.32
+   "percent_rostered": 58.65
   },
   {
    "id": 4432577,
@@ -1743,24 +1697,24 @@
    "locked": false,
    "projections": {
     "14": {
-     "points": 18.83,
+     "points": 18.91,
      "source": "espn"
     },
     "15": {
-     "points": 16.98,
+     "points": 17.05,
      "source": "espn"
     },
     "16": {
-     "points": 16.75,
+     "points": 16.78,
      "source": "bot"
     }
    },
-   "ros_per_game": 16.75,
-   "ros_points": 119.7,
+   "ros_per_game": 16.78,
+   "ros_points": 120.0,
    "season_points": 243.3,
    "season_avg": 20.275000000000002,
    "bye": 8,
-   "percent_rostered": 88.62
+   "percent_rostered": 89.26
   },
   {
    "id": 4047365,
@@ -1791,7 +1745,7 @@
    "season_points": 54.5,
    "season_avg": 13.625,
    "bye": 11,
-   "percent_rostered": 91.61
+   "percent_rostered": 91.78
   },
   {
    "id": 4612826,
@@ -1822,7 +1776,7 @@
    "season_points": 97.3,
    "season_avg": 10.811111111111112,
    "bye": 7,
-   "percent_rostered": 85.14
+   "percent_rostered": 86.1
   },
   {
    "id": 4260224,
@@ -1853,7 +1807,7 @@
    "season_points": 37.0,
    "season_avg": 3.0833333333333335,
    "bye": 8,
-   "percent_rostered": 69.13
+   "percent_rostered": 70.16
   },
   {
    "id": 4372016,
@@ -1884,7 +1838,7 @@
    "season_points": 114.0,
    "season_avg": 9.5,
    "bye": 10,
-   "percent_rostered": 83.09
+   "percent_rostered": 82.15
   },
   {
    "id": 4575131,
@@ -1915,7 +1869,7 @@
    "season_points": 88.2,
    "season_avg": 11.025,
    "bye": 7,
-   "percent_rostered": 74.78
+   "percent_rostered": 74.17
   },
   {
    "id": 5083076,
@@ -1925,11 +1879,11 @@
    "fantasy_team": "Alexandra's Halftime Show ",
    "slot": "TE",
    "status": "ONTEAM",
-   "injury": "ACTIVE",
+   "injury": "QUESTIONABLE",
    "locked": false,
    "projections": {
     "14": {
-     "points": 10.79,
+     "points": 10.78,
      "source": "espn"
     },
     "15": {
@@ -1937,16 +1891,16 @@
      "source": "espn"
     },
     "16": {
-     "points": 10.15,
+     "points": 10.14,
      "source": "bot"
     }
    },
-   "ros_per_game": 10.15,
-   "ros_points": 72.0,
+   "ros_per_game": 10.14,
+   "ros_points": 68.5,
    "season_points": 140.4,
    "season_avg": 11.700000000000001,
    "bye": 11,
-   "percent_rostered": 92.34
+   "percent_rostered": 92.8
   },
   {
    "id": 4870653,
@@ -1954,13 +1908,13 @@
    "position": "WR",
    "nfl_team": "CLE",
    "fantasy_team": "Alexandra's Halftime Show ",
-   "slot": "WR",
+   "slot": "BE",
    "status": "ONTEAM",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
     "14": {
-     "points": 11.69,
+     "points": 11.67,
      "source": "espn"
     },
     "15": {
@@ -1977,7 +1931,7 @@
    "season_points": 128.8,
    "season_avg": 10.733333333333334,
    "bye": 11,
-   "percent_rostered": 72.33
+   "percent_rostered": 75.1
   },
   {
    "id": 4362619,
@@ -2008,38 +1962,7 @@
    "season_points": 85.0,
    "season_avg": 7.083333333333333,
    "bye": 7,
-   "percent_rostered": 66.57
-  },
-  {
-   "id": -16004,
-   "name": "Bengals D/ST",
-   "position": "D/ST",
-   "nfl_team": "CIN",
-   "fantasy_team": "Alexandra's Halftime Show ",
-   "slot": "D/ST",
-   "status": "ONTEAM",
-   "injury": "ACTIVE",
-   "locked": false,
-   "projections": {
-    "14": {
-     "points": 3.36,
-     "source": "espn"
-    },
-    "15": {
-     "points": 5.13,
-     "source": "espn"
-    },
-    "16": {
-     "points": 4.21,
-     "source": "bot"
-    }
-   },
-   "ros_per_game": 4.21,
-   "ros_points": 30.0,
-   "season_points": 68.0,
-   "season_avg": 5.666666666666667,
-   "bye": 6,
-   "percent_rostered": 52.51
+   "percent_rostered": 54.67
   },
   {
    "id": 5081335,
@@ -2047,7 +1970,7 @@
    "position": "K",
    "nfl_team": "WSH",
    "fantasy_team": "Alexandra's Halftime Show ",
-   "slot": "K",
+   "slot": "BE",
    "status": "ONTEAM",
    "injury": "ACTIVE",
    "locked": false,
@@ -2070,7 +1993,38 @@
    "season_points": 116.0,
    "season_avg": 9.666666666666666,
    "bye": 7,
-   "percent_rostered": 55.13
+   "percent_rostered": 48.07
+  },
+  {
+   "id": -16030,
+   "name": "Jaguars D/ST",
+   "position": "D/ST",
+   "nfl_team": "JAX",
+   "fantasy_team": "Alexandra's Halftime Show ",
+   "slot": "D/ST",
+   "status": "ONTEAM",
+   "injury": "ACTIVE",
+   "locked": false,
+   "projections": {
+    "14": {
+     "points": 6.81,
+     "source": "espn"
+    },
+    "15": {
+     "points": 5.8,
+     "source": "espn"
+    },
+    "16": {
+     "points": 5.66,
+     "source": "bot"
+    }
+   },
+   "ros_per_game": 5.66,
+   "ros_points": 41.0,
+   "season_points": 78.0,
+   "season_avg": 6.5,
+   "bye": 7,
+   "percent_rostered": 67.11
   },
   {
    "id": 4429795,
@@ -2101,7 +2055,7 @@
    "season_points": 352.9,
    "season_avg": 29.408333333333335,
    "bye": 6,
-   "percent_rostered": 99.83
+   "percent_rostered": 99.93
   },
   {
    "id": 4890973,
@@ -2109,7 +2063,7 @@
    "position": "RB",
    "nfl_team": "LV",
    "fantasy_team": "Elliott Eats Everyone",
-   "slot": "BE",
+   "slot": "RB",
    "status": "ONTEAM",
    "injury": "ACTIVE",
    "locked": false,
@@ -2132,7 +2086,7 @@
    "season_points": 193.4,
    "season_avg": 16.116666666666667,
    "bye": 13,
-   "percent_rostered": 98.17
+   "percent_rostered": 98.38
   },
   {
    "id": 4248528,
@@ -2163,7 +2117,7 @@
    "season_points": 222.4,
    "season_avg": 18.533333333333335,
    "bye": 11,
-   "percent_rostered": 97.28
+   "percent_rostered": 97.42
   },
   {
    "id": 16800,
@@ -2181,7 +2135,7 @@
      "source": "espn"
     },
     "15": {
-     "points": 15.66,
+     "points": 15.67,
      "source": "espn"
     },
     "16": {
@@ -2194,7 +2148,7 @@
    "season_points": 104.0,
    "season_avg": 17.333333333333332,
    "bye": 11,
-   "percent_rostered": 89.99
+   "percent_rostered": 89.85
   },
   {
    "id": 4035538,
@@ -2204,28 +2158,28 @@
    "fantasy_team": "Elliott Eats Everyone",
    "slot": "BE",
    "status": "ONTEAM",
-   "injury": "ACTIVE",
+   "injury": "INJURY_RESERVE",
    "locked": false,
    "projections": {
     "14": {
-     "points": 10.25,
+     "points": 0.0,
      "source": "espn"
     },
     "15": {
-     "points": 9.76,
+     "points": 0.0,
      "source": "espn"
     },
     "16": {
-     "points": 10.39,
+     "points": 0.0,
      "source": "bot"
     }
    },
-   "ros_per_game": 10.39,
-   "ros_points": 71.7,
+   "ros_per_game": 9.46,
+   "ros_points": 7.1,
    "season_points": 75.7,
    "season_avg": 9.4625,
    "bye": 8,
-   "percent_rostered": 82.76
+   "percent_rostered": 77.87
   },
   {
    "id": 4361050,
@@ -2256,7 +2210,7 @@
    "season_points": 186.7,
    "season_avg": 15.558333333333332,
    "bye": 8,
-   "percent_rostered": 97.0
+   "percent_rostered": 97.2
   },
   {
    "id": 4685415,
@@ -2287,7 +2241,7 @@
    "season_points": 153.2,
    "season_avg": 12.766666666666666,
    "bye": 7,
-   "percent_rostered": 22.83
+   "percent_rostered": 22.72
   },
   {
    "id": 4567104,
@@ -2295,7 +2249,7 @@
    "position": "K",
    "nfl_team": "MIN",
    "fantasy_team": "Elliott Eats Everyone",
-   "slot": "BE",
+   "slot": "K",
    "status": "ONTEAM",
    "injury": "ACTIVE",
    "locked": false,
@@ -2318,7 +2272,7 @@
    "season_points": 123.0,
    "season_avg": 10.25,
    "bye": 6,
-   "percent_rostered": 88.0
+   "percent_rostered": 88.26
   },
   {
    "id": 4241478,
@@ -2349,7 +2303,7 @@
    "season_points": 141.1,
    "season_avg": 20.157142857142855,
    "bye": 10,
-   "percent_rostered": 97.34
+   "percent_rostered": 97.71
   },
   {
    "id": 3916387,
@@ -2380,7 +2334,7 @@
    "season_points": 79.08,
    "season_avg": 15.815999999999999,
    "bye": 13,
-   "percent_rostered": 70.4
+   "percent_rostered": 69.93
   },
   {
    "id": 4589212,
@@ -2411,7 +2365,7 @@
    "season_points": 38.0,
    "season_avg": 3.1666666666666665,
    "bye": 10,
-   "percent_rostered": 76.49
+   "percent_rostered": 73.12
   },
   {
    "id": 4239996,
@@ -2419,7 +2373,7 @@
    "position": "RB",
    "nfl_team": "NO",
    "fantasy_team": "Elliott Eats Everyone",
-   "slot": "RB",
+   "slot": "BE",
    "status": "ONTEAM",
    "injury": "ACTIVE",
    "locked": false,
@@ -2442,7 +2396,7 @@
    "season_points": 70.2,
    "season_avg": 10.028571428571428,
    "bye": 8,
-   "percent_rostered": 87.39
+   "percent_rostered": 87.5
   },
   {
    "id": 4426338,
@@ -2450,7 +2404,7 @@
    "position": "QB",
    "nfl_team": "DEN",
    "fantasy_team": "Elliott Eats Everyone",
-   "slot": "QB",
+   "slot": "BE",
    "status": "ONTEAM",
    "injury": "ACTIVE",
    "locked": false,
@@ -2473,7 +2427,7 @@
    "season_points": 166.18,
    "season_avg": 13.848333333333334,
    "bye": 10,
-   "percent_rostered": 64.28
+   "percent_rostered": 65.51
   },
   {
    "id": 5082424,
@@ -2481,7 +2435,7 @@
    "position": "K",
    "nfl_team": "NYG",
    "fantasy_team": "Elliott Eats Everyone",
-   "slot": "K",
+   "slot": "BE",
    "status": "ONTEAM",
    "injury": "ACTIVE",
    "locked": false,
@@ -2504,7 +2458,7 @@
    "season_points": 110.0,
    "season_avg": 9.166666666666666,
    "bye": 8,
-   "percent_rostered": 49.18
+   "percent_rostered": 44.7
   },
   {
    "id": 4432777,
@@ -2535,7 +2489,7 @@
    "season_points": 171.0,
    "season_avg": 14.25,
    "bye": 10,
-   "percent_rostered": 65.81
+   "percent_rostered": 56.05
   },
   {
    "id": -16027,
@@ -2557,47 +2511,16 @@
      "source": "espn"
     },
     "16": {
-     "points": 6.05,
+     "points": 6.06,
      "source": "bot"
     }
    },
-   "ros_per_game": 6.05,
+   "ros_per_game": 6.06,
    "ros_points": 44.8,
    "season_points": 99.0,
    "season_avg": 8.25,
    "bye": 10,
-   "percent_rostered": 69.06
-  },
-  {
-   "id": 3912547,
-   "name": "Sam Darnold",
-   "position": "QB",
-   "nfl_team": "SEA",
-   "fantasy_team": "Elliott Eats Everyone",
-   "slot": "BE",
-   "status": "ONTEAM",
-   "injury": "ACTIVE",
-   "locked": false,
-   "projections": {
-    "14": {
-     "points": 12.9,
-     "source": "espn"
-    },
-    "15": {
-     "points": 13.54,
-     "source": "espn"
-    },
-    "16": {
-     "points": 12.55,
-     "source": "bot"
-    }
-   },
-   "ros_per_game": 12.55,
-   "ros_points": 89.7,
-   "season_points": 115.64,
-   "season_avg": 12.84888888888889,
-   "bye": 11,
-   "percent_rostered": 56.46
+   "percent_rostered": 62.83
   },
   {
    "id": 4431452,
@@ -2628,7 +2551,38 @@
    "season_points": 184.2,
    "season_avg": 18.419999999999998,
    "bye": 11,
-   "percent_rostered": 64.29
+   "percent_rostered": 63.36
+  },
+  {
+   "id": 4837248,
+   "name": "Fernando Mendoza",
+   "position": "QB",
+   "nfl_team": "LV",
+   "fantasy_team": "Elliott Eats Everyone",
+   "slot": "QB",
+   "status": "ONTEAM",
+   "injury": "ACTIVE",
+   "locked": false,
+   "projections": {
+    "14": {
+     "points": 18.0,
+     "source": "espn"
+    },
+    "15": {
+     "points": 14.25,
+     "source": "espn"
+    },
+    "16": {
+     "points": 13.01,
+     "source": "bot"
+    }
+   },
+   "ros_per_game": 13.01,
+   "ros_points": 97.9,
+   "season_points": 50.98,
+   "season_avg": 8.496666666666668,
+   "bye": 13,
+   "percent_rostered": 36.8
   },
   {
    "id": 4242335,
@@ -2659,7 +2613,7 @@
    "season_points": 205.5,
    "season_avg": 17.125,
    "bye": 13,
-   "percent_rostered": 99.07
+   "percent_rostered": 99.36
   },
   {
    "id": 3929630,
@@ -2690,7 +2644,7 @@
    "season_points": 96.7,
    "season_avg": 9.670000000000002,
    "bye": 10,
-   "percent_rostered": 95.54
+   "percent_rostered": 95.86
   },
   {
    "id": 4258173,
@@ -2704,24 +2658,24 @@
    "locked": false,
    "projections": {
     "14": {
-     "points": 13.96,
+     "points": 14.02,
      "source": "espn"
     },
     "15": {
-     "points": 13.25,
+     "points": 13.31,
      "source": "espn"
     },
     "16": {
-     "points": 13.81,
+     "points": 13.83,
      "source": "bot"
     }
    },
-   "ros_per_game": 13.81,
-   "ros_points": 96.0,
+   "ros_per_game": 13.83,
+   "ros_points": 96.2,
    "season_points": 151.5,
    "season_avg": 15.15,
    "bye": 8,
-   "percent_rostered": 98.89
+   "percent_rostered": 98.87
   },
   {
    "id": 4429615,
@@ -2752,7 +2706,7 @@
    "season_points": 179.3,
    "season_avg": 16.3,
    "bye": 13,
-   "percent_rostered": 98.14
+   "percent_rostered": 98.21
   },
   {
    "id": 3040151,
@@ -2783,7 +2737,7 @@
    "season_points": 176.4,
    "season_avg": 14.700000000000001,
    "bye": 8,
-   "percent_rostered": 99.03
+   "percent_rostered": 99.2
   },
   {
    "id": 4871023,
@@ -2814,7 +2768,7 @@
    "season_points": 147.9,
    "season_avg": 14.790000000000001,
    "bye": 9,
-   "percent_rostered": 88.14
+   "percent_rostered": 90.27
   },
   {
    "id": 2577417,
@@ -2845,7 +2799,7 @@
    "season_points": 271.12,
    "season_avg": 20.855384615384615,
    "bye": 14,
-   "percent_rostered": 95.66
+   "percent_rostered": 95.06
   },
   {
    "id": 4362759,
@@ -2876,7 +2830,7 @@
    "season_points": 256.0,
    "season_avg": 21.333333333333332,
    "bye": 5,
-   "percent_rostered": 89.78
+   "percent_rostered": 89.83
   },
   {
    "id": 4360310,
@@ -2907,7 +2861,7 @@
    "season_points": 215.68,
    "season_avg": 17.973333333333333,
    "bye": 7,
-   "percent_rostered": 95.5
+   "percent_rostered": 94.69
   },
   {
    "id": -16023,
@@ -2938,7 +2892,7 @@
    "season_points": 107.0,
    "season_avg": 8.916666666666666,
    "bye": 9,
-   "percent_rostered": 85.94
+   "percent_rostered": 85.74
   },
   {
    "id": 4426340,
@@ -2969,7 +2923,7 @@
    "season_points": 284.0,
    "season_avg": 23.666666666666668,
    "bye": 13,
-   "percent_rostered": 85.79
+   "percent_rostered": 91.43
   },
   {
    "id": 4361432,
@@ -3000,7 +2954,7 @@
    "season_points": 62.0,
    "season_avg": 8.857142857142858,
    "bye": 11,
-   "percent_rostered": 36.9
+   "percent_rostered": 36.57
   },
   {
    "id": 4569618,
@@ -3031,7 +2985,7 @@
    "season_points": 147.6,
    "season_avg": 13.41818181818182,
    "bye": 13,
-   "percent_rostered": 96.45
+   "percent_rostered": 96.27
   },
   {
    "id": 15847,
@@ -3062,7 +3016,7 @@
    "season_points": 149.2,
    "season_avg": 12.433333333333332,
    "bye": 5,
-   "percent_rostered": 95.15
+   "percent_rostered": 95.26
   },
   {
    "id": 4696981,
@@ -3093,7 +3047,7 @@
    "season_points": 110.7,
    "season_avg": 11.070000000000002,
    "bye": 8,
-   "percent_rostered": 93.17
+   "percent_rostered": 92.47
   },
   {
    "id": 5084956,
@@ -3124,7 +3078,7 @@
    "season_points": 42.0,
    "season_avg": 3.5,
    "bye": 13,
-   "percent_rostered": 30.18
+   "percent_rostered": 31.93
   },
   {
    "id": 4360234,
@@ -3155,7 +3109,7 @@
    "season_points": 113.0,
    "season_avg": 9.416666666666666,
    "bye": 6,
-   "percent_rostered": 26.72
+   "percent_rostered": 24.95
   },
   {
    "id": 4035685,
@@ -3186,7 +3140,7 @@
    "season_points": 38.0,
    "season_avg": 3.1666666666666665,
    "bye": 11,
-   "percent_rostered": 70.99
+   "percent_rostered": 71.0
   },
   {
    "id": 4040761,
@@ -3217,7 +3171,7 @@
    "season_points": 55.8,
    "season_avg": 6.2,
    "bye": 8,
-   "percent_rostered": 40.45
+   "percent_rostered": 33.29
   },
   {
    "id": 4262921,
@@ -3248,7 +3202,7 @@
    "season_points": 183.6,
    "season_avg": 16.69090909090909,
    "bye": 6,
-   "percent_rostered": 99.83
+   "percent_rostered": 99.84
   },
   {
    "id": 3918298,
@@ -3279,7 +3233,7 @@
    "season_points": 262.4,
    "season_avg": 21.86666666666667,
    "bye": 7,
-   "percent_rostered": 99.8
+   "percent_rostered": 99.89
   },
   {
    "id": -16026,
@@ -3310,7 +3264,7 @@
    "season_points": 105.0,
    "season_avg": 8.75,
    "bye": 11,
-   "percent_rostered": 82.89
+   "percent_rostered": 88.35
   },
   {
    "id": 4426385,
@@ -3341,7 +3295,7 @@
    "season_points": 61.4,
    "season_avg": 12.280000000000001,
    "bye": 11,
-   "percent_rostered": 88.09
+   "percent_rostered": 89.12
   },
   {
    "id": 4241416,
@@ -3372,7 +3326,7 @@
    "season_points": 266.0,
    "season_avg": 22.166666666666668,
    "bye": 5,
-   "percent_rostered": 98.46
+   "percent_rostered": 98.7
   },
   {
    "id": 4695883,
@@ -3403,7 +3357,7 @@
    "season_points": 127.2,
    "season_avg": 11.563636363636364,
    "bye": 5,
-   "percent_rostered": 82.56
+   "percent_rostered": 81.61
   },
   {
    "id": 4832955,
@@ -3434,7 +3388,7 @@
    "season_points": 157.8,
    "season_avg": 13.15,
    "bye": 5,
-   "percent_rostered": 88.07
+   "percent_rostered": 84.58
   },
   {
    "id": 4595348,
@@ -3465,7 +3419,7 @@
    "season_points": 178.1,
    "season_avg": 14.841666666666669,
    "bye": 8,
-   "percent_rostered": 99.08
+   "percent_rostered": 99.0
   },
   {
    "id": 2612151,
@@ -3496,7 +3450,7 @@
    "season_points": 289.0,
    "season_avg": 24.083333333333332,
    "bye": 10,
-   "percent_rostered": 89.6
+   "percent_rostered": 89.32
   },
   {
    "id": 4702555,
@@ -3510,7 +3464,7 @@
    "locked": false,
    "projections": {
     "14": {
-     "points": 16.54,
+     "points": 16.53,
      "source": "espn"
     },
     "15": {
@@ -3527,7 +3481,7 @@
    "season_points": 129.3,
    "season_avg": 16.1625,
    "bye": 10,
-   "percent_rostered": 93.58
+   "percent_rostered": 93.69
   },
   {
    "id": 4686361,
@@ -3558,7 +3512,7 @@
    "season_points": 129.0,
    "season_avg": 10.75,
    "bye": 7,
-   "percent_rostered": 94.19
+   "percent_rostered": 94.35
   },
   {
    "id": 3051397,
@@ -3589,7 +3543,7 @@
    "season_points": 41.0,
    "season_avg": 3.4166666666666665,
    "bye": 9,
-   "percent_rostered": 69.74
+   "percent_rostered": 70.94
   },
   {
    "id": -16028,
@@ -3607,7 +3561,7 @@
      "source": "espn"
     },
     "15": {
-     "points": 6.15,
+     "points": 6.7,
      "source": "espn"
     },
     "16": {
@@ -3616,11 +3570,11 @@
     }
    },
    "ros_per_game": 4.24,
-   "ros_points": 32.7,
+   "ros_points": 33.5,
    "season_points": 69.0,
    "season_avg": 5.75,
    "bye": 7,
-   "percent_rostered": 32.77
+   "percent_rostered": 27.42
   },
   {
    "id": 4360698,
@@ -3651,7 +3605,7 @@
    "season_points": 60.04,
    "season_avg": 15.010000000000002,
    "bye": 10,
-   "percent_rostered": 47.41
+   "percent_rostered": 44.13
   },
   {
    "id": 4360248,
@@ -3665,55 +3619,24 @@
    "locked": false,
    "projections": {
     "14": {
-     "points": 7.11,
+     "points": 7.12,
      "source": "espn"
     },
     "15": {
-     "points": 7.84,
+     "points": 7.89,
      "source": "espn"
     },
     "16": {
-     "points": 8.09,
+     "points": 8.1,
      "source": "bot"
     }
    },
-   "ros_per_game": 8.09,
-   "ros_points": 55.3,
+   "ros_per_game": 8.1,
+   "ros_points": 55.4,
    "season_points": 92.3,
    "season_avg": 7.691666666666667,
    "bye": 11,
-   "percent_rostered": 77.59
-  },
-  {
-   "id": 4367209,
-   "name": "Greg Dulcich",
-   "position": "TE",
-   "nfl_team": "MIA",
-   "fantasy_team": "C-Hawks",
-   "slot": "BE",
-   "status": "ONTEAM",
-   "injury": "ACTIVE",
-   "locked": false,
-   "projections": {
-    "14": {
-     "points": 7.14,
-     "source": "espn"
-    },
-    "15": {
-     "points": 7.09,
-     "source": "espn"
-    },
-    "16": {
-     "points": 6.38,
-     "source": "bot"
-    }
-   },
-   "ros_per_game": 6.38,
-   "ros_points": 46.5,
-   "season_points": 78.0,
-   "season_avg": 6.5,
-   "bye": 6,
-   "percent_rostered": 10.56
+   "percent_rostered": 76.29
   },
   {
    "id": 4870795,
@@ -3744,13 +3667,13 @@
    "season_points": 102.2,
    "season_avg": 8.516666666666667,
    "bye": 10,
-   "percent_rostered": 47.92
+   "percent_rostered": 45.59
   },
   {
-   "id": 4682648,
-   "name": "Malachi Fields",
-   "position": "WR",
-   "nfl_team": "NYG",
+   "id": 2576925,
+   "name": "Darren Waller",
+   "position": "TE",
+   "nfl_team": "CAR",
    "fantasy_team": "C-Hawks",
    "slot": "BE",
    "status": "ONTEAM",
@@ -3758,24 +3681,55 @@
    "locked": false,
    "projections": {
     "14": {
-     "points": 9.49,
+     "points": 7.21,
      "source": "espn"
     },
     "15": {
-     "points": 9.71,
+     "points": 7.17,
      "source": "espn"
     },
     "16": {
-     "points": 7.53,
+     "points": 6.59,
      "source": "bot"
     }
    },
-   "ros_per_game": 7.53,
-   "ros_points": 57.9,
-   "season_points": 105.9,
-   "season_avg": 8.825000000000001,
-   "bye": 8,
-   "percent_rostered": 52.15
+   "ros_per_game": 6.59,
+   "ros_points": 47.6,
+   "season_points": 103.0,
+   "season_avg": 8.583333333333334,
+   "bye": 5,
+   "percent_rostered": 25.65
+  },
+  {
+   "id": 4600981,
+   "name": "Pat Bryant",
+   "position": "WR",
+   "nfl_team": "DEN",
+   "fantasy_team": "C-Hawks",
+   "slot": "BE",
+   "status": "ONTEAM",
+   "injury": "ACTIVE",
+   "locked": false,
+   "projections": {
+    "14": {
+     "points": 9.8,
+     "source": "espn"
+    },
+    "15": {
+     "points": 10.09,
+     "source": "espn"
+    },
+    "16": {
+     "points": 9.45,
+     "source": "bot"
+    }
+   },
+   "ros_per_game": 9.45,
+   "ros_points": 67.5,
+   "season_points": 93.4,
+   "season_avg": 11.675,
+   "bye": 10,
+   "percent_rostered": 30.64
   },
   {
    "id": 4362628,
@@ -3806,7 +3760,7 @@
    "season_points": 241.6,
    "season_avg": 20.133333333333336,
    "bye": 6,
-   "percent_rostered": 99.86
+   "percent_rostered": 99.91
   },
   {
    "id": 3043078,
@@ -3837,7 +3791,7 @@
    "season_points": 189.98,
    "season_avg": 15.831666666666669,
    "bye": 13,
-   "percent_rostered": 98.65
+   "percent_rostered": 98.8
   },
   {
    "id": 4361307,
@@ -3855,7 +3809,7 @@
      "source": "espn"
     },
     "15": {
-     "points": 14.77,
+     "points": 14.76,
      "source": "espn"
     },
     "16": {
@@ -3864,11 +3818,11 @@
     }
    },
    "ros_per_game": 14.18,
-   "ros_points": 86.0,
+   "ros_points": 85.9,
    "season_points": 222.4,
    "season_avg": 17.107692307692307,
    "bye": 14,
-   "percent_rostered": 99.71
+   "percent_rostered": 99.78
   },
   {
    "id": 4685472,
@@ -3899,7 +3853,7 @@
    "season_points": 186.2,
    "season_avg": 15.516666666666666,
    "bye": 5,
-   "percent_rostered": 97.8
+   "percent_rostered": 97.91
   },
   {
    "id": 4259545,
@@ -3930,7 +3884,7 @@
    "season_points": 198.4,
    "season_avg": 16.53333333333333,
    "bye": 10,
-   "percent_rostered": 97.48
+   "percent_rostered": 97.5
   },
   {
    "id": 4043130,
@@ -3948,7 +3902,7 @@
      "source": "espn"
     },
     "15": {
-     "points": 19.67,
+     "points": 19.68,
      "source": "espn"
     },
     "16": {
@@ -3961,7 +3915,7 @@
    "season_points": 223.5,
    "season_avg": 18.625,
    "bye": 6,
-   "percent_rostered": 90.58
+   "percent_rostered": 90.19
   },
   {
    "id": 4569173,
@@ -3992,7 +3946,7 @@
    "season_points": 172.8,
    "season_avg": 14.4,
    "bye": 11,
-   "percent_rostered": 91.67
+   "percent_rostered": 91.76
   },
   {
    "id": -16014,
@@ -4006,11 +3960,11 @@
    "locked": false,
    "projections": {
     "14": {
-     "points": 3.64,
+     "points": 3.65,
      "source": "espn"
     },
     "15": {
-     "points": 5.94,
+     "points": 5.85,
      "source": "espn"
     },
     "16": {
@@ -4019,11 +3973,11 @@
     }
    },
    "ros_per_game": 5.12,
-   "ros_points": 35.6,
+   "ros_points": 35.5,
    "season_points": 80.0,
    "season_avg": 6.666666666666667,
    "bye": 11,
-   "percent_rostered": 71.79
+   "percent_rostered": 69.03
   },
   {
    "id": 4361741,
@@ -4037,7 +3991,7 @@
    "locked": false,
    "projections": {
     "14": {
-     "points": 20.0,
+     "points": 19.99,
      "source": "espn"
     },
     "15": {
@@ -4045,16 +3999,16 @@
      "source": "espn"
     },
     "16": {
-     "points": 18.85,
+     "points": 18.84,
      "source": "bot"
     }
    },
-   "ros_per_game": 18.85,
-   "ros_points": 140.9,
+   "ros_per_game": 18.84,
+   "ros_points": 140.8,
    "season_points": 254.48,
    "season_avg": 23.134545454545457,
    "bye": 8,
-   "percent_rostered": 98.33
+   "percent_rostered": 98.61
   },
   {
    "id": 4038815,
@@ -4085,7 +4039,7 @@
    "season_points": 64.1,
    "season_avg": 7.122222222222222,
    "bye": 9,
-   "percent_rostered": 63.65
+   "percent_rostered": 60.96
   },
   {
    "id": 4360078,
@@ -4116,7 +4070,7 @@
    "season_points": 12.2,
    "season_avg": 6.1,
    "bye": 13,
-   "percent_rostered": 34.37
+   "percent_rostered": 34.03
   },
   {
    "id": 3050073,
@@ -4147,7 +4101,7 @@
    "season_points": 197.5,
    "season_avg": 16.458333333333332,
    "bye": 7,
-   "percent_rostered": 62.11
+   "percent_rostered": 60.48
   },
   {
    "id": 3046439,
@@ -4178,7 +4132,7 @@
    "season_points": 110.4,
    "season_avg": 9.200000000000001,
    "bye": 11,
-   "percent_rostered": 47.55
+   "percent_rostered": 47.69
   },
   {
    "id": 3126486,
@@ -4192,7 +4146,7 @@
    "locked": false,
    "projections": {
     "14": {
-     "points": 12.24,
+     "points": 12.28,
      "source": "espn"
     },
     "15": {
@@ -4200,16 +4154,16 @@
      "source": "espn"
     },
     "16": {
-     "points": 11.48,
+     "points": 11.49,
      "source": "bot"
     }
    },
-   "ros_per_game": 11.48,
-   "ros_points": 80.3,
+   "ros_per_game": 11.49,
+   "ros_points": 80.4,
    "season_points": 110.9,
    "season_avg": 13.8625,
    "bye": 8,
-   "percent_rostered": 82.72
+   "percent_rostered": 82.66
   },
   {
    "id": 4039396,
@@ -4240,7 +4194,7 @@
    "season_points": 28.0,
    "season_avg": 2.3333333333333335,
    "bye": 11,
-   "percent_rostered": 74.64
+   "percent_rostered": 72.94
   },
   {
    "id": 4249087,
@@ -4271,7 +4225,7 @@
    "season_points": 119.0,
    "season_avg": 9.916666666666666,
    "bye": 13,
-   "percent_rostered": 18.76
+   "percent_rostered": 19.73
   },
   {
    "id": 3139477,
@@ -4302,7 +4256,7 @@
    "season_points": 222.72,
    "season_avg": 18.56,
    "bye": 5,
-   "percent_rostered": 94.61
+   "percent_rostered": 94.57
   },
   {
    "id": -16020,
@@ -4316,11 +4270,11 @@
    "locked": false,
    "projections": {
     "14": {
-     "points": 4.16,
+     "points": 4.15,
      "source": "espn"
     },
     "15": {
-     "points": 7.43,
+     "points": 7.42,
      "source": "espn"
     },
     "16": {
@@ -4333,7 +4287,7 @@
    "season_points": 65.0,
    "season_avg": 5.416666666666667,
    "bye": 13,
-   "percent_rostered": 14.79
+   "percent_rostered": 14.04
   },
   {
    "id": 17372,
@@ -4364,7 +4318,7 @@
    "season_points": 116.0,
    "season_avg": 9.666666666666666,
    "bye": 9,
-   "percent_rostered": 64.75
+   "percent_rostered": 62.58
   },
   {
    "id": 4430807,
@@ -4378,24 +4332,24 @@
    "locked": false,
    "projections": {
     "14": {
-     "points": 17.96,
+     "points": 17.99,
      "source": "espn"
     },
     "15": {
-     "points": 18.71,
+     "points": 19.04,
      "source": "espn"
     },
     "16": {
-     "points": 18.24,
+     "points": 18.25,
      "source": "bot"
     }
    },
-   "ros_per_game": 18.24,
-   "ros_points": 128.1,
+   "ros_per_game": 18.25,
+   "ros_points": 128.7,
    "season_points": 239.2,
    "season_avg": 19.933333333333334,
    "bye": 11,
-   "percent_rostered": 99.72
+   "percent_rostered": 99.89
   },
   {
    "id": 4426502,
@@ -4409,24 +4363,24 @@
    "locked": false,
    "projections": {
     "14": {
-     "points": 13.43,
+     "points": 13.45,
      "source": "espn"
     },
     "15": {
-     "points": 15.11,
+     "points": 14.94,
      "source": "espn"
     },
     "16": {
-     "points": 13.67,
+     "points": 13.68,
      "source": "bot"
     }
    },
-   "ros_per_game": 13.67,
-   "ros_points": 97.6,
+   "ros_per_game": 13.68,
+   "ros_points": 97.4,
    "season_points": 192.1,
    "season_avg": 16.008333333333336,
    "bye": 11,
-   "percent_rostered": 99.17
+   "percent_rostered": 99.14
   },
   {
    "id": 4432665,
@@ -4457,7 +4411,7 @@
    "season_points": 149.8,
    "season_avg": 18.725,
    "bye": 13,
-   "percent_rostered": 99.55
+   "percent_rostered": 99.76
   },
   {
    "id": 4430737,
@@ -4488,7 +4442,7 @@
    "season_points": 185.3,
    "season_avg": 15.441666666666668,
    "bye": 11,
-   "percent_rostered": 98.31
+   "percent_rostered": 97.39
   },
   {
    "id": 3138826,
@@ -4519,7 +4473,7 @@
    "season_points": 238.5,
    "season_avg": 19.875,
    "bye": 8,
-   "percent_rostered": 97.94
+   "percent_rostered": 97.67
   },
   {
    "id": 2976212,
@@ -4537,20 +4491,20 @@
      "source": "espn"
     },
     "15": {
-     "points": 11.14,
+     "points": 11.12,
      "source": "espn"
     },
     "16": {
-     "points": 10.22,
+     "points": 10.21,
      "source": "bot"
     }
    },
-   "ros_per_game": 10.22,
+   "ros_per_game": 10.21,
    "ros_points": 73.2,
    "season_points": 138.7,
    "season_avg": 12.609090909090908,
    "bye": 7,
-   "percent_rostered": 90.12
+   "percent_rostered": 89.22
   },
   {
    "id": 4696044,
@@ -4581,7 +4535,7 @@
    "season_points": 61.5,
    "season_avg": 5.125,
    "bye": 8,
-   "percent_rostered": 33.38
+   "percent_rostered": 32.08
   },
   {
    "id": 4710714,
@@ -4612,7 +4566,7 @@
    "season_points": 0.0,
    "season_avg": 0.0,
    "bye": 8,
-   "percent_rostered": 17.19
+   "percent_rostered": 16.99
   },
   {
    "id": 3915189,
@@ -4643,7 +4597,7 @@
    "season_points": 215.0,
    "season_avg": 17.916666666666668,
    "bye": 13,
-   "percent_rostered": 57.46
+   "percent_rostered": 58.58
   },
   {
    "id": 4832800,
@@ -4653,11 +4607,11 @@
    "fantasy_team": "Cheeseball Champ",
    "slot": "BE",
    "status": "ONTEAM",
-   "injury": "ACTIVE",
+   "injury": "QUESTIONABLE",
    "locked": false,
    "projections": {
     "14": {
-     "points": 10.99,
+     "points": 10.97,
      "source": "espn"
     },
     "15": {
@@ -4665,16 +4619,16 @@
      "source": "espn"
     },
     "16": {
-     "points": 9.66,
+     "points": 9.65,
      "source": "bot"
     }
    },
-   "ros_per_game": 9.66,
-   "ros_points": 70.1,
+   "ros_per_game": 9.65,
+   "ros_points": 66.5,
    "season_points": 112.2,
    "season_avg": 10.200000000000001,
    "bye": 11,
-   "percent_rostered": 67.9
+   "percent_rostered": 68.31
   },
   {
    "id": -16007,
@@ -4705,7 +4659,7 @@
    "season_points": 86.0,
    "season_avg": 7.166666666666667,
    "bye": 10,
-   "percent_rostered": 93.79
+   "percent_rostered": 90.98
   },
   {
    "id": 14880,
@@ -4736,7 +4690,7 @@
    "season_points": 226.0,
    "season_avg": 17.384615384615383,
    "bye": 6,
-   "percent_rostered": 69.42
+   "percent_rostered": 69.59
   },
   {
    "id": 16737,
@@ -4767,7 +4721,7 @@
    "season_points": 127.2,
    "season_avg": 14.133333333333333,
    "bye": 8,
-   "percent_rostered": 93.6
+   "percent_rostered": 93.48
   },
   {
    "id": 3046779,
@@ -4798,7 +4752,7 @@
    "season_points": 219.28,
    "season_avg": 18.273333333333333,
    "bye": 6,
-   "percent_rostered": 91.64
+   "percent_rostered": 92.55
   },
   {
    "id": 3917232,
@@ -4829,7 +4783,7 @@
    "season_points": 135.0,
    "season_avg": 11.25,
    "bye": 7,
-   "percent_rostered": 91.08
+   "percent_rostered": 90.72
   },
   {
    "id": 4426354,
@@ -4860,7 +4814,7 @@
    "season_points": 190.6,
    "season_avg": 15.883333333333333,
    "bye": 14,
-   "percent_rostered": 98.98
+   "percent_rostered": 98.72
   },
   {
    "id": 4430027,
@@ -4891,7 +4845,7 @@
    "season_points": 124.6,
    "season_avg": 10.383333333333335,
    "bye": 6,
-   "percent_rostered": 95.74
+   "percent_rostered": 95.86
   },
   {
    "id": 4360569,
@@ -4922,7 +4876,7 @@
    "season_points": 62.5,
    "season_avg": 7.8125,
    "bye": 6,
-   "percent_rostered": 64.82
+   "percent_rostered": 64.46
   },
   {
    "id": 15928,
@@ -4953,7 +4907,7 @@
    "season_points": 45.0,
    "season_avg": 3.75,
    "bye": 5,
-   "percent_rostered": 56.57
+   "percent_rostered": 56.64
   },
   {
    "id": 4429160,
@@ -4984,7 +4938,7 @@
    "season_points": 24.6,
    "season_avg": 8.200000000000001,
    "bye": 6,
-   "percent_rostered": 25.38
+   "percent_rostered": 25.46
   },
   {
    "id": 4428331,
@@ -5015,7 +4969,7 @@
    "season_points": 103.8,
    "season_avg": 10.38,
    "bye": 5,
-   "percent_rostered": 94.51
+   "percent_rostered": 94.01
   },
   {
    "id": 4426388,
@@ -5046,7 +5000,7 @@
    "season_points": 153.4,
    "season_avg": 12.783333333333333,
    "bye": 6,
-   "percent_rostered": 93.44
+   "percent_rostered": 93.2
   },
   {
    "id": 3916148,
@@ -5077,7 +5031,7 @@
    "season_points": 179.3,
    "season_avg": 14.941666666666668,
    "bye": 9,
-   "percent_rostered": 94.57
+   "percent_rostered": 94.59
   },
   {
    "id": 3042519,
@@ -5108,7 +5062,7 @@
    "season_points": 137.5,
    "season_avg": 11.458333333333334,
    "bye": 6,
-   "percent_rostered": 83.9
+   "percent_rostered": 84.07
   },
   {
    "id": 4569559,
@@ -5139,7 +5093,7 @@
    "season_points": 133.2,
    "season_avg": 11.1,
    "bye": 8,
-   "percent_rostered": 36.83
+   "percent_rostered": 37.56
   },
   {
    "id": 4045180,
@@ -5170,7 +5124,7 @@
    "season_points": 38.0,
    "season_avg": 2.923076923076923,
    "bye": 14,
-   "percent_rostered": 80.45
+   "percent_rostered": 69.6
   },
   {
    "id": 12483,
@@ -5188,7 +5142,7 @@
      "source": "espn"
     },
     "15": {
-     "points": 17.2,
+     "points": 17.21,
      "source": "espn"
     },
     "16": {
@@ -5201,7 +5155,7 @@
    "season_points": 176.46,
    "season_avg": 14.705,
    "bye": 11,
-   "percent_rostered": 78.44
+   "percent_rostered": 75.85
   },
   {
    "id": 4683062,
@@ -5232,7 +5186,7 @@
    "season_points": 89.1,
    "season_avg": 7.425,
    "bye": 5,
-   "percent_rostered": 52.48
+   "percent_rostered": 51.68
   },
   {
    "id": 4723086,
@@ -5263,7 +5217,7 @@
    "season_points": 94.7,
    "season_avg": 8.60909090909091,
    "bye": 10,
-   "percent_rostered": 87.76
+   "percent_rostered": 86.86
   },
   {
    "id": 4569682,
@@ -5294,7 +5248,7 @@
    "season_points": 42.4,
    "season_avg": 8.48,
    "bye": 8,
-   "percent_rostered": 10.38
+   "percent_rostered": 14.41
   },
   {
    "id": 4710855,
@@ -5312,7 +5266,7 @@
      "source": "espn"
     },
     "15": {
-     "points": 7.11,
+     "points": 7.12,
      "source": "espn"
     },
     "16": {
@@ -5325,7 +5279,7 @@
    "season_points": 65.5,
    "season_avg": 5.458333333333333,
    "bye": 11,
-   "percent_rostered": 21.48
+   "percent_rostered": 20.77
   },
   {
    "id": 4870805,
@@ -5356,7 +5310,7 @@
    "season_points": 230.0,
    "season_avg": 20.90909090909091,
    "bye": 9,
-   "percent_rostered": 35.39
+   "percent_rostered": 38.14
   },
   {
    "id": 4880281,
@@ -5387,7 +5341,7 @@
    "season_points": 38.6,
    "season_avg": 7.720000000000001,
    "bye": 8,
-   "percent_rostered": 58.22
+   "percent_rostered": 53.65
   },
   {
    "id": 4362081,
@@ -5418,7 +5372,7 @@
    "season_points": 100.0,
    "season_avg": 8.333333333333334,
    "bye": 7,
-   "percent_rostered": 54.11
+   "percent_rostered": 56.17
   },
   {
    "id": 4688380,
@@ -5449,7 +5403,7 @@
    "season_points": 192.4,
    "season_avg": 16.033333333333335,
    "bye": 9,
-   "percent_rostered": 41.13
+   "percent_rostered": 48.84
   },
   {
    "id": 4366031,
@@ -5463,24 +5417,24 @@
    "locked": false,
    "projections": {
     "14": {
-     "points": 7.99,
+     "points": 8.03,
      "source": "espn"
     },
     "15": {
-     "points": 7.61,
+     "points": 7.66,
      "source": "espn"
     },
     "16": {
-     "points": 7.63,
+     "points": 7.65,
      "source": "bot"
     }
    },
-   "ros_per_game": 7.63,
-   "ros_points": 53.7,
+   "ros_per_game": 7.65,
+   "ros_points": 53.9,
    "season_points": 55.7,
    "season_avg": 9.283333333333333,
    "bye": 8,
-   "percent_rostered": 49.17
+   "percent_rostered": 46.56
   },
   {
    "id": -16025,
@@ -5511,7 +5465,7 @@
    "season_points": 104.0,
    "season_avg": 8.666666666666666,
    "bye": 8,
-   "percent_rostered": 72.54
+   "percent_rostered": 70.28
   },
   {
    "id": 4243331,
@@ -5542,7 +5496,7 @@
    "season_points": 66.7,
    "season_avg": 5.558333333333334,
    "bye": 10,
-   "percent_rostered": 15.97
+   "percent_rostered": 20.31
   },
   {
    "id": 4430878,
@@ -5573,7 +5527,7 @@
    "season_points": 297.16,
    "season_avg": 24.763333333333335,
    "bye": 11,
-   "percent_rostered": 99.62
+   "percent_rostered": 99.9
   },
   {
    "id": 4685382,
@@ -5604,7 +5558,7 @@
    "season_points": 120.8,
    "season_avg": 10.066666666666666,
    "bye": 7,
-   "percent_rostered": 92.71
+   "percent_rostered": 92.69
   },
   {
    "id": 4361370,
@@ -5635,7 +5589,7 @@
    "season_points": 194.4,
    "season_avg": 16.2,
    "bye": 8,
-   "percent_rostered": 98.97
+   "percent_rostered": 98.89
   },
   {
    "id": 4685702,
@@ -5645,11 +5599,11 @@
    "fantasy_team": "Dabob Dungies",
    "slot": "BE",
    "status": "ONTEAM",
-   "injury": "ACTIVE",
+   "injury": "QUESTIONABLE",
    "locked": false,
    "projections": {
     "14": {
-     "points": 14.47,
+     "points": 14.46,
      "source": "espn"
     },
     "15": {
@@ -5662,11 +5616,11 @@
     }
    },
    "ros_per_game": 12.14,
-   "ros_points": 87.9,
+   "ros_points": 83.2,
    "season_points": 127.2,
    "season_avg": 11.563636363636364,
    "bye": 11,
-   "percent_rostered": 92.12
+   "percent_rostered": 92.14
   },
   {
    "id": 4685278,
@@ -5680,7 +5634,7 @@
    "locked": false,
    "projections": {
     "14": {
-     "points": 12.59,
+     "points": 12.58,
      "source": "espn"
     },
     "15": {
@@ -5697,7 +5651,7 @@
    "season_points": 161.6,
    "season_avg": 13.466666666666667,
    "bye": 10,
-   "percent_rostered": 93.75
+   "percent_rostered": 93.29
   },
   {
    "id": 4608686,
@@ -5728,7 +5682,7 @@
    "season_points": 84.8,
    "season_avg": 12.114285714285714,
    "bye": 10,
-   "percent_rostered": 74.93
+   "percent_rostered": 74.99
   },
   {
    "id": 2971573,
@@ -5759,7 +5713,7 @@
    "season_points": 131.0,
    "season_avg": 10.916666666666666,
    "bye": 8,
-   "percent_rostered": 89.38
+   "percent_rostered": 89.33
   },
   {
    "id": 4361331,
@@ -5790,7 +5744,7 @@
    "season_points": 216.5,
    "season_avg": 18.041666666666668,
    "bye": 13,
-   "percent_rostered": 38.19
+   "percent_rostered": 38.32
   },
   {
    "id": 3929851,
@@ -5821,7 +5775,7 @@
    "season_points": 40.0,
    "season_avg": 3.3333333333333335,
    "bye": 11,
-   "percent_rostered": 30.33
+   "percent_rostered": 28.81
   },
   {
    "id": 4427729,
@@ -5852,7 +5806,7 @@
    "season_points": 191.0,
    "season_avg": 17.363636363636363,
    "bye": 6,
-   "percent_rostered": 12.15
+   "percent_rostered": 10.97
   },
   {
    "id": 4427366,
@@ -5883,7 +5837,7 @@
    "season_points": 92.3,
    "season_avg": 13.185714285714287,
    "bye": 13,
-   "percent_rostered": 94.01
+   "percent_rostered": 93.82
   },
   {
    "id": 3915511,
@@ -5914,7 +5868,7 @@
    "season_points": 281.58,
    "season_avg": 23.465000000000003,
    "bye": 6,
-   "percent_rostered": 99.36
+   "percent_rostered": 99.49
   },
   {
    "id": 4431299,
@@ -5945,7 +5899,7 @@
    "season_points": 155.9,
    "season_avg": 12.991666666666667,
    "bye": 10,
-   "percent_rostered": 89.63
+   "percent_rostered": 90.55
   },
   {
    "id": 4429096,
@@ -5976,7 +5930,7 @@
    "season_points": 157.0,
    "season_avg": 13.083333333333334,
    "bye": 11,
-   "percent_rostered": 88.99
+   "percent_rostered": 89.94
   },
   {
    "id": 4035239,
@@ -6007,7 +5961,7 @@
    "season_points": 46.0,
    "season_avg": 3.8333333333333335,
    "bye": 10,
-   "percent_rostered": 73.97
+   "percent_rostered": 73.37
   },
   {
    "id": -16008,
@@ -6025,7 +5979,7 @@
      "source": "espn"
     },
     "15": {
-     "points": 5.55,
+     "points": 5.46,
      "source": "espn"
     },
     "16": {
@@ -6034,11 +5988,11 @@
     }
    },
    "ros_per_game": 5.39,
-   "ros_points": 38.0,
+   "ros_points": 37.9,
    "season_points": 67.0,
    "season_avg": 5.583333333333333,
    "bye": 6,
-   "percent_rostered": 46.94
+   "percent_rostered": 45.76
   },
   {
    "id": -16005,
@@ -6056,7 +6010,7 @@
      "source": "espn"
     },
     "15": {
-     "points": 6.9,
+     "points": 6.82,
      "source": "espn"
     },
     "16": {
@@ -6065,11 +6019,11 @@
     }
    },
    "ros_per_game": 5.71,
-   "ros_points": 43.2,
+   "ros_points": 43.0,
    "season_points": 77.0,
    "season_avg": 6.416666666666667,
    "bye": 11,
-   "percent_rostered": 31.03
+   "percent_rostered": 49.98
   },
   {
    "id": 4576297,
@@ -6100,7 +6054,7 @@
    "season_points": 89.9,
    "season_avg": 7.491666666666667,
    "bye": 11,
-   "percent_rostered": 48.68
+   "percent_rostered": 54.31
   },
   {
    "id": 15864,
@@ -6109,7 +6063,7 @@
    "nfl_team": "NYJ",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6131,7 +6085,7 @@
    "season_points": 171.4,
    "season_avg": 14.283333333333331,
    "bye": 13,
-   "percent_rostered": 15.13
+   "percent_rostered": 14.46
   },
   {
    "id": 3052587,
@@ -6140,7 +6094,7 @@
    "nfl_team": "TB",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6162,38 +6116,38 @@
    "season_points": 106.24,
    "season_avg": 11.804444444444446,
    "bye": 10,
-   "percent_rostered": 30.34
+   "percent_rostered": 29.48
   },
   {
-   "id": 4837248,
-   "name": "Fernando Mendoza",
+   "id": 4429084,
+   "name": "Anthony Richardson Sr.",
    "position": "QB",
-   "nfl_team": "LV",
+   "nfl_team": "IND",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
     "14": {
-     "points": 18.0,
+     "points": 16.5,
      "source": "espn"
     },
     "15": {
-     "points": 14.25,
+     "points": 19.17,
      "source": "espn"
     },
     "16": {
-     "points": 13.01,
+     "points": 10.89,
      "source": "bot"
     }
    },
-   "ros_per_game": 13.01,
-   "ros_points": 97.9,
-   "season_points": 50.98,
-   "season_avg": 8.496666666666668,
+   "ros_per_game": 10.89,
+   "ros_points": 94.3,
+   "season_points": 18.34,
+   "season_avg": 4.585,
    "bye": 13,
-   "percent_rostered": 28.68
+   "percent_rostered": 7.89
   },
   {
    "id": 4038941,
@@ -6202,7 +6156,7 @@
    "nfl_team": "LAC",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6224,7 +6178,69 @@
    "season_points": 128.3,
    "season_avg": 11.663636363636364,
    "bye": 7,
-   "percent_rostered": 31.26
+   "percent_rostered": 30.88
+  },
+  {
+   "id": 3912547,
+   "name": "Sam Darnold",
+   "position": "QB",
+   "nfl_team": "SEA",
+   "fantasy_team": null,
+   "slot": null,
+   "status": "WAIVERS",
+   "injury": "ACTIVE",
+   "locked": false,
+   "projections": {
+    "14": {
+     "points": 12.9,
+     "source": "espn"
+    },
+    "15": {
+     "points": 13.54,
+     "source": "espn"
+    },
+    "16": {
+     "points": 12.55,
+     "source": "bot"
+    }
+   },
+   "ros_per_game": 12.55,
+   "ros_points": 89.7,
+   "season_points": 115.64,
+   "season_avg": 12.84888888888889,
+   "bye": 11,
+   "percent_rostered": 46.41
+  },
+  {
+   "id": 4432762,
+   "name": "Shedeur Sanders",
+   "position": "QB",
+   "nfl_team": "CLE",
+   "fantasy_team": null,
+   "slot": null,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE",
+   "locked": false,
+   "projections": {
+    "14": {
+     "points": 16.54,
+     "source": "espn"
+    },
+    "15": {
+     "points": 14.41,
+     "source": "espn"
+    },
+    "16": {
+     "points": 11.19,
+     "source": "bot"
+    }
+   },
+   "ros_per_game": 11.19,
+   "ros_points": 88.5,
+   "season_points": 44.62,
+   "season_avg": 7.436666666666667,
+   "bye": 11,
+   "percent_rostered": 18.55
   },
   {
    "id": 4433970,
@@ -6233,7 +6249,7 @@
    "nfl_team": "NYG",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6255,7 +6271,7 @@
    "season_points": 93.96,
    "season_avg": 11.745000000000001,
    "bye": 8,
-   "percent_rostered": 31.8
+   "percent_rostered": 29.87
   },
   {
    "id": 2578570,
@@ -6264,7 +6280,7 @@
    "nfl_team": "BAL",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6286,38 +6302,7 @@
    "season_points": 151.14,
    "season_avg": 13.739999999999998,
    "bye": 13,
-   "percent_rostered": 9.89
-  },
-  {
-   "id": 4360423,
-   "name": "Michael Penix Jr.",
-   "position": "QB",
-   "nfl_team": "ATL",
-   "fantasy_team": null,
-   "slot": null,
-   "status": "WAIVERS",
-   "injury": "OUT",
-   "locked": false,
-   "projections": {
-    "14": {
-     "points": 0.0,
-     "source": "espn"
-    },
-    "15": {
-     "points": 13.46,
-     "source": "espn"
-    },
-    "16": {
-     "points": 11.74,
-     "source": "bot"
-    }
-   },
-   "ros_per_game": 11.74,
-   "ros_points": 73.0,
-   "season_points": 115.3,
-   "season_avg": 11.530000000000001,
-   "bye": 11,
-   "percent_rostered": 8.64
+   "percent_rostered": 9.47
   },
   {
    "id": 3917315,
@@ -6326,7 +6311,7 @@
    "nfl_team": "MIN",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6348,7 +6333,7 @@
    "season_points": 73.58,
    "season_avg": 12.263333333333335,
    "bye": 6,
-   "percent_rostered": 20.83
+   "percent_rostered": 20.44
   },
   {
    "id": 4040715,
@@ -6357,7 +6342,7 @@
    "nfl_team": "PHI",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "INJURY_RESERVE",
    "locked": false,
    "projections": {
@@ -6379,38 +6364,7 @@
    "season_points": 80.02,
    "season_avg": 16.004,
    "bye": 10,
-   "percent_rostered": 24.19
-  },
-  {
-   "id": 3122840,
-   "name": "Deshaun Watson",
-   "position": "QB",
-   "nfl_team": "CLE",
-   "fantasy_team": null,
-   "slot": null,
-   "status": "WAIVERS",
-   "injury": "INJURY_RESERVE",
-   "locked": false,
-   "projections": {
-    "14": {
-     "points": 0.0,
-     "source": "espn"
-    },
-    "15": {
-     "points": 0.0,
-     "source": "espn"
-    },
-    "16": {
-     "points": 0.0,
-     "source": "bot"
-    }
-   },
-   "ros_per_game": 15.67,
-   "ros_points": 11.8,
-   "season_points": 156.72,
-   "season_avg": 15.672,
-   "bye": 11,
-   "percent_rostered": 12.33
+   "percent_rostered": 24.15
   },
   {
    "id": 4568490,
@@ -6419,7 +6373,7 @@
    "nfl_team": "DEN",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6441,7 +6395,7 @@
    "season_points": 85.0,
    "season_avg": 12.142857142857142,
    "bye": 10,
-   "percent_rostered": 53.17
+   "percent_rostered": 62.5
   },
   {
    "id": 4685247,
@@ -6450,7 +6404,7 @@
    "nfl_team": "NYJ",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6472,7 +6426,7 @@
    "season_points": 130.4,
    "season_avg": 10.866666666666667,
    "bye": 13,
-   "percent_rostered": 59.59
+   "percent_rostered": 59.32
   },
   {
    "id": 4038441,
@@ -6481,7 +6435,7 @@
    "nfl_team": "BAL",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6503,7 +6457,38 @@
    "season_points": 104.0,
    "season_avg": 8.666666666666666,
    "bye": 13,
-   "percent_rostered": 32.7
+   "percent_rostered": 37.73
+  },
+  {
+   "id": 4429059,
+   "name": "Woody Marks",
+   "position": "RB",
+   "nfl_team": "HOU",
+   "fantasy_team": null,
+   "slot": null,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE",
+   "locked": false,
+   "projections": {
+    "14": {
+     "points": 10.23,
+     "source": "espn"
+    },
+    "15": {
+     "points": 9.73,
+     "source": "espn"
+    },
+    "16": {
+     "points": 7.93,
+     "source": "bot"
+    }
+   },
+   "ros_per_game": 7.93,
+   "ros_points": 60.5,
+   "season_points": 95.1,
+   "season_avg": 8.645454545454546,
+   "bye": 8,
+   "percent_rostered": 59.95
   },
   {
    "id": 5081397,
@@ -6512,12 +6497,12 @@
    "nfl_team": "CLE",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
     "14": {
-     "points": 8.93,
+     "points": 8.92,
      "source": "espn"
     },
     "15": {
@@ -6525,16 +6510,16 @@
      "source": "espn"
     },
     "16": {
-     "points": 7.55,
+     "points": 7.54,
      "source": "bot"
     }
    },
-   "ros_per_game": 7.55,
+   "ros_per_game": 7.54,
    "ros_points": 55.4,
    "season_points": 55.3,
    "season_avg": 7.8999999999999995,
    "bye": 11,
-   "percent_rostered": 32.89
+   "percent_rostered": 32.62
   },
   {
    "id": 4887558,
@@ -6543,7 +6528,7 @@
    "nfl_team": "SEA",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6565,38 +6550,7 @@
    "season_points": 88.0,
    "season_avg": 9.777777777777779,
    "bye": 11,
-   "percent_rostered": 26.5
-  },
-  {
-   "id": 4429059,
-   "name": "Woody Marks",
-   "position": "RB",
-   "nfl_team": "HOU",
-   "fantasy_team": null,
-   "slot": null,
-   "status": "WAIVERS",
-   "injury": "ACTIVE",
-   "locked": false,
-   "projections": {
-    "14": {
-     "points": 8.35,
-     "source": "espn"
-    },
-    "15": {
-     "points": 7.99,
-     "source": "espn"
-    },
-    "16": {
-     "points": 7.3,
-     "source": "bot"
-    }
-   },
-   "ros_per_game": 7.3,
-   "ros_points": 53.2,
-   "season_points": 95.1,
-   "season_avg": 8.645454545454546,
-   "bye": 8,
-   "percent_rostered": 58.84
+   "percent_rostered": 29.31
   },
   {
    "id": 3116389,
@@ -6605,7 +6559,7 @@
    "nfl_team": "CIN",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6627,7 +6581,7 @@
    "season_points": 96.6,
    "season_avg": 8.049999999999999,
    "bye": 6,
-   "percent_rostered": 32.97
+   "percent_rostered": 30.6
   },
   {
    "id": 4596334,
@@ -6636,7 +6590,7 @@
    "nfl_team": "LAC",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6658,7 +6612,7 @@
    "season_points": 53.9,
    "season_avg": 4.8999999999999995,
    "bye": 7,
-   "percent_rostered": 8.18
+   "percent_rostered": 9.66
   },
   {
    "id": 3068267,
@@ -6667,7 +6621,7 @@
    "nfl_team": "WSH",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6689,7 +6643,7 @@
    "season_points": 47.8,
    "season_avg": 5.311111111111111,
    "bye": 7,
-   "percent_rostered": 18.56
+   "percent_rostered": 16.83
   },
   {
    "id": 4686658,
@@ -6698,7 +6652,7 @@
    "nfl_team": "LV",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6720,7 +6674,7 @@
    "season_points": 47.4,
    "season_avg": 3.9499999999999997,
    "bye": 13,
-   "percent_rostered": 13.4
+   "percent_rostered": 13.23
   },
   {
    "id": 4047650,
@@ -6729,12 +6683,12 @@
    "nfl_team": "PIT",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
     "14": {
-     "points": 9.89,
+     "points": 9.9,
      "source": "espn"
     },
     "15": {
@@ -6751,7 +6705,7 @@
    "season_points": 121.0,
    "season_avg": 10.083333333333334,
    "bye": 9,
-   "percent_rostered": 85.09
+   "percent_rostered": 84.61
   },
   {
    "id": 4869645,
@@ -6760,7 +6714,7 @@
    "nfl_team": "MIA",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6782,7 +6736,7 @@
    "season_points": 98.6,
    "season_avg": 10.955555555555556,
    "bye": 6,
-   "percent_rostered": 37.04
+   "percent_rostered": 38.29
   },
   {
    "id": 4373678,
@@ -6791,7 +6745,7 @@
    "nfl_team": "BUF",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6813,7 +6767,7 @@
    "season_points": 125.3,
    "season_avg": 10.441666666666668,
    "bye": 7,
-   "percent_rostered": 68.64
+   "percent_rostered": 69.43
   },
   {
    "id": 3916433,
@@ -6822,7 +6776,7 @@
    "nfl_team": "JAX",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6844,7 +6798,7 @@
    "season_points": 127.8,
    "season_avg": 10.65,
    "bye": 7,
-   "percent_rostered": 82.63
+   "percent_rostered": 81.83
   },
   {
    "id": 4597500,
@@ -6853,7 +6807,7 @@
    "nfl_team": "NYJ",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6875,7 +6829,7 @@
    "season_points": 77.9,
    "season_avg": 9.7375,
    "bye": 13,
-   "percent_rostered": 39.43
+   "percent_rostered": 38.89
   },
   {
    "id": 4429205,
@@ -6884,7 +6838,7 @@
    "nfl_team": "MIN",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6906,7 +6860,7 @@
    "season_points": 62.0,
    "season_avg": 7.75,
    "bye": 6,
-   "percent_rostered": 65.54
+   "percent_rostered": 64.95
   },
   {
    "id": 15818,
@@ -6915,7 +6869,7 @@
    "nfl_team": "SF",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6937,7 +6891,7 @@
    "season_points": 129.2,
    "season_avg": 10.766666666666666,
    "bye": 8,
-   "percent_rostered": 46.0
+   "percent_rostered": 49.22
   },
   {
    "id": 2991662,
@@ -6946,7 +6900,7 @@
    "nfl_team": "NE",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6968,7 +6922,38 @@
    "season_points": 79.7,
    "season_avg": 9.9625,
    "bye": 11,
-   "percent_rostered": 15.31
+   "percent_rostered": 14.99
+  },
+  {
+   "id": 4682648,
+   "name": "Malachi Fields",
+   "position": "WR",
+   "nfl_team": "NYG",
+   "fantasy_team": null,
+   "slot": null,
+   "status": "WAIVERS",
+   "injury": "ACTIVE",
+   "locked": false,
+   "projections": {
+    "14": {
+     "points": 9.49,
+     "source": "espn"
+    },
+    "15": {
+     "points": 9.71,
+     "source": "espn"
+    },
+    "16": {
+     "points": 7.53,
+     "source": "bot"
+    }
+   },
+   "ros_per_game": 7.53,
+   "ros_points": 57.9,
+   "season_points": 105.9,
+   "season_avg": 8.825000000000001,
+   "bye": 8,
+   "percent_rostered": 45.83
   },
   {
    "id": 4428718,
@@ -6977,7 +6962,7 @@
    "nfl_team": "LV",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -6999,38 +6984,7 @@
    "season_points": 123.6,
    "season_avg": 10.299999999999999,
    "bye": 13,
-   "percent_rostered": 40.85
-  },
-  {
-   "id": 4723820,
-   "name": "Omar Cooper Jr.",
-   "position": "WR",
-   "nfl_team": "NYJ",
-   "fantasy_team": null,
-   "slot": null,
-   "status": "WAIVERS",
-   "injury": "QUESTIONABLE",
-   "locked": false,
-   "projections": {
-    "14": {
-     "points": 8.02,
-     "source": "espn"
-    },
-    "15": {
-     "points": 8.63,
-     "source": "espn"
-    },
-    "16": {
-     "points": 8.09,
-     "source": "bot"
-    }
-   },
-   "ros_per_game": 8.09,
-   "ros_points": 54.7,
-   "season_points": 62.6,
-   "season_avg": 10.433333333333334,
-   "bye": 13,
-   "percent_rostered": 27.4
+   "percent_rostered": 39.55
   },
   {
    "id": 4385690,
@@ -7039,7 +6993,7 @@
    "nfl_team": "BUF",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7061,7 +7015,7 @@
    "season_points": 112.1,
    "season_avg": 10.19090909090909,
    "bye": 7,
-   "percent_rostered": 75.4
+   "percent_rostered": 76.62
   },
   {
    "id": 3121023,
@@ -7070,7 +7024,7 @@
    "nfl_team": "PHI",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "QUESTIONABLE",
    "locked": false,
    "projections": {
@@ -7092,7 +7046,7 @@
    "season_points": 82.7,
    "season_avg": 9.18888888888889,
    "bye": 10,
-   "percent_rostered": 62.09
+   "percent_rostered": 61.57
   },
   {
    "id": 4361411,
@@ -7101,7 +7055,7 @@
    "nfl_team": "PIT",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7123,7 +7077,7 @@
    "season_points": 113.4,
    "season_avg": 9.450000000000001,
    "bye": 9,
-   "percent_rostered": 36.82
+   "percent_rostered": 37.62
   },
   {
    "id": 4430539,
@@ -7132,7 +7086,7 @@
    "nfl_team": "JAX",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "QUESTIONABLE",
    "locked": false,
    "projections": {
@@ -7154,38 +7108,7 @@
    "season_points": 95.9,
    "season_avg": 8.718181818181819,
    "bye": 7,
-   "percent_rostered": 44.76
-  },
-  {
-   "id": 2576925,
-   "name": "Darren Waller",
-   "position": "TE",
-   "nfl_team": "CAR",
-   "fantasy_team": null,
-   "slot": null,
-   "status": "WAIVERS",
-   "injury": "ACTIVE",
-   "locked": false,
-   "projections": {
-    "14": {
-     "points": 7.21,
-     "source": "espn"
-    },
-    "15": {
-     "points": 7.17,
-     "source": "espn"
-    },
-    "16": {
-     "points": 6.59,
-     "source": "bot"
-    }
-   },
-   "ros_per_game": 6.59,
-   "ros_points": 47.6,
-   "season_points": 103.0,
-   "season_avg": 8.583333333333334,
-   "bye": 5,
-   "percent_rostered": 20.82
+   "percent_rostered": 43.85
   },
   {
    "id": 3116164,
@@ -7194,7 +7117,7 @@
    "nfl_team": "CIN",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7216,7 +7139,38 @@
    "season_points": 99.1,
    "season_avg": 8.258333333333333,
    "bye": 6,
-   "percent_rostered": 41.13
+   "percent_rostered": 37.62
+  },
+  {
+   "id": 4367209,
+   "name": "Greg Dulcich",
+   "position": "TE",
+   "nfl_team": "MIA",
+   "fantasy_team": null,
+   "slot": null,
+   "status": "WAIVERS",
+   "injury": "ACTIVE",
+   "locked": false,
+   "projections": {
+    "14": {
+     "points": 7.14,
+     "source": "espn"
+    },
+    "15": {
+     "points": 7.09,
+     "source": "espn"
+    },
+    "16": {
+     "points": 6.38,
+     "source": "bot"
+    }
+   },
+   "ros_per_game": 6.38,
+   "ros_points": 46.5,
+   "season_points": 78.0,
+   "season_avg": 6.5,
+   "bye": 6,
+   "percent_rostered": 7.99
   },
   {
    "id": 3116365,
@@ -7225,7 +7179,7 @@
    "nfl_team": "BAL",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7247,7 +7201,7 @@
    "season_points": 82.3,
    "season_avg": 6.858333333333334,
    "bye": 13,
-   "percent_rostered": 48.86
+   "percent_rostered": 47.94
   },
   {
    "id": 4429086,
@@ -7256,7 +7210,7 @@
    "nfl_team": "LV",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7278,7 +7232,7 @@
    "season_points": 107.3,
    "season_avg": 8.941666666666668,
    "bye": 13,
-   "percent_rostered": 21.03
+   "percent_rostered": 21.34
   },
   {
    "id": 3117256,
@@ -7287,29 +7241,29 @@
    "nfl_team": "HOU",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
     "14": {
-     "points": 5.27,
+     "points": 5.29,
      "source": "espn"
     },
     "15": {
-     "points": 4.98,
+     "points": 5.01,
      "source": "espn"
     },
     "16": {
-     "points": 6.5,
+     "points": 6.51,
      "source": "bot"
     }
    },
-   "ros_per_game": 6.5,
-   "ros_points": 42.0,
+   "ros_per_game": 6.51,
+   "ros_points": 42.1,
    "season_points": 98.7,
    "season_avg": 8.225,
    "bye": 8,
-   "percent_rostered": 31.85
+   "percent_rostered": 30.2
   },
   {
    "id": 3929645,
@@ -7318,7 +7272,7 @@
    "nfl_team": "NO",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7340,7 +7294,7 @@
    "season_points": 88.0,
    "season_avg": 8.0,
    "bye": 8,
-   "percent_rostered": 25.68
+   "percent_rostered": 24.85
   },
   {
    "id": 4035369,
@@ -7349,7 +7303,7 @@
    "nfl_team": "CHI",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7371,7 +7325,7 @@
    "season_points": 139.5,
    "season_avg": 11.625,
    "bye": 10,
-   "percent_rostered": 61.52
+   "percent_rostered": 61.5
   },
   {
    "id": 4361366,
@@ -7380,7 +7334,7 @@
    "nfl_team": "HOU",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7402,7 +7356,7 @@
    "season_points": 135.5,
    "season_avg": 11.291666666666666,
    "bye": 8,
-   "percent_rostered": 16.74
+   "percent_rostered": 17.85
   },
   {
    "id": 2971282,
@@ -7411,7 +7365,7 @@
    "nfl_team": "SF",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7433,7 +7387,7 @@
    "season_points": 110.0,
    "season_avg": 9.166666666666666,
    "bye": 8,
-   "percent_rostered": 27.59
+   "percent_rostered": 27.21
   },
   {
    "id": 4360277,
@@ -7442,7 +7396,7 @@
    "nfl_team": "MIN",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7464,7 +7418,7 @@
    "season_points": 102.0,
    "season_avg": 8.5,
    "bye": 6,
-   "percent_rostered": 16.23
+   "percent_rostered": 16.33
   },
   {
    "id": 4570040,
@@ -7473,7 +7427,7 @@
    "nfl_team": "SEA",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7495,7 +7449,7 @@
    "season_points": 107.0,
    "season_avg": 8.916666666666666,
    "bye": 11,
-   "percent_rostered": 11.88
+   "percent_rostered": 12.19
   },
   {
    "id": 4040982,
@@ -7504,7 +7458,7 @@
    "nfl_team": "DAL",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7526,7 +7480,7 @@
    "season_points": 157.5,
    "season_avg": 12.115384615384615,
    "bye": 14,
-   "percent_rostered": 36.24
+   "percent_rostered": 33.81
   },
   {
    "id": 13977,
@@ -7535,7 +7489,7 @@
    "nfl_team": "PIT",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7557,7 +7511,7 @@
    "season_points": 97.5,
    "season_avg": 8.125,
    "bye": 9,
-   "percent_rostered": 13.95
+   "percent_rostered": 13.63
   },
   {
    "id": 4035495,
@@ -7566,7 +7520,7 @@
    "nfl_team": "CAR",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7588,7 +7542,7 @@
    "season_points": 93.0,
    "season_avg": 7.75,
    "bye": 5,
-   "percent_rostered": 9.55
+   "percent_rostered": 9.41
   },
   {
    "id": 3915282,
@@ -7597,7 +7551,7 @@
    "nfl_team": "DEN",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7619,7 +7573,7 @@
    "season_points": 100.0,
    "season_avg": 8.333333333333334,
    "bye": 10,
-   "percent_rostered": 11.86
+   "percent_rostered": 11.7
   },
   {
    "id": 4685759,
@@ -7628,7 +7582,7 @@
    "nfl_team": "PHI",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7650,7 +7604,7 @@
    "season_points": 103.5,
    "season_avg": 8.625,
    "bye": 10,
-   "percent_rostered": 17.3
+   "percent_rostered": 17.91
   },
   {
    "id": 4685724,
@@ -7659,7 +7613,7 @@
    "nfl_team": "HOU",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7681,7 +7635,7 @@
    "season_points": 120.0,
    "season_avg": 10.0,
    "bye": 8,
-   "percent_rostered": 63.54
+   "percent_rostered": 63.29
   },
   {
    "id": 4685248,
@@ -7690,7 +7644,7 @@
    "nfl_team": "NYJ",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "QUESTIONABLE",
    "locked": false,
    "projections": {
@@ -7712,7 +7666,7 @@
    "season_points": 134.0,
    "season_avg": 12.181818181818182,
    "bye": 13,
-   "percent_rostered": 41.99
+   "percent_rostered": 43.87
   },
   {
    "id": 3915239,
@@ -7721,7 +7675,7 @@
    "nfl_team": "JAX",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7743,7 +7697,7 @@
    "season_points": 110.0,
    "season_avg": 9.166666666666666,
    "bye": 7,
-   "percent_rostered": 35.73
+   "percent_rostered": 34.83
   },
   {
    "id": 4875196,
@@ -7752,7 +7706,7 @@
    "nfl_team": "LAR",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7774,7 +7728,7 @@
    "season_points": 105.5,
    "season_avg": 8.791666666666666,
    "bye": 11,
-   "percent_rostered": 23.38
+   "percent_rostered": 23.33
   },
   {
    "id": 3916655,
@@ -7783,7 +7737,7 @@
    "nfl_team": "LV",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7805,7 +7759,7 @@
    "season_points": 93.0,
    "season_avg": 7.75,
    "bye": 13,
-   "percent_rostered": 55.79
+   "percent_rostered": 57.74
   },
   {
    "id": 3918310,
@@ -7814,7 +7768,7 @@
    "nfl_team": "NO",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7836,7 +7790,7 @@
    "season_points": 109.5,
    "season_avg": 9.954545454545455,
    "bye": 8,
-   "percent_rostered": 20.41
+   "percent_rostered": 20.94
   },
   {
    "id": 4426659,
@@ -7845,7 +7799,7 @@
    "nfl_team": "KC",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7867,7 +7821,7 @@
    "season_points": 118.0,
    "season_avg": 9.833333333333334,
    "bye": 5,
-   "percent_rostered": 29.45
+   "percent_rostered": 29.97
   },
   {
    "id": 4565190,
@@ -7876,7 +7830,7 @@
    "nfl_team": "MIN",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7898,7 +7852,7 @@
    "season_points": 84.0,
    "season_avg": 7.0,
    "bye": 6,
-   "percent_rostered": 42.99
+   "percent_rostered": 42.18
   },
   {
    "id": 4046528,
@@ -7907,7 +7861,7 @@
    "nfl_team": "MIA",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7929,7 +7883,7 @@
    "season_points": 101.5,
    "season_avg": 8.458333333333334,
    "bye": 6,
-   "percent_rostered": 19.75
+   "percent_rostered": 18.84
   },
   {
    "id": 4240754,
@@ -7938,7 +7892,7 @@
    "nfl_team": "CIN",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7960,7 +7914,7 @@
    "season_points": 92.5,
    "season_avg": 7.708333333333333,
    "bye": 6,
-   "percent_rostered": 33.9
+   "percent_rostered": 32.58
   },
   {
    "id": 4566094,
@@ -7969,7 +7923,7 @@
    "nfl_team": "MIA",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -7991,7 +7945,38 @@
    "season_points": 247.0,
    "season_avg": 20.583333333333332,
    "bye": 6,
-   "percent_rostered": 69.09
+   "percent_rostered": 70.53
+  },
+  {
+   "id": 4361652,
+   "name": "Payton Wilson",
+   "position": "LB",
+   "nfl_team": "PIT",
+   "fantasy_team": null,
+   "slot": null,
+   "status": "WAIVERS",
+   "injury": "ACTIVE",
+   "locked": false,
+   "projections": {
+    "14": {
+     "points": 18.93,
+     "source": "espn"
+    },
+    "15": {
+     "points": 18.58,
+     "source": "espn"
+    },
+    "16": {
+     "points": 17.62,
+     "source": "bot"
+    }
+   },
+   "ros_per_game": 17.62,
+   "ros_points": 126.1,
+   "season_points": 238.0,
+   "season_avg": 19.833333333333332,
+   "bye": 9,
+   "percent_rostered": 38.39
   },
   {
    "id": 4429834,
@@ -8000,7 +7985,7 @@
    "nfl_team": "TEN",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8022,7 +8007,7 @@
    "season_points": 152.0,
    "season_avg": 13.818181818181818,
    "bye": 9,
-   "percent_rostered": 40.21
+   "percent_rostered": 40.5
   },
   {
    "id": 4431519,
@@ -8031,7 +8016,7 @@
    "nfl_team": "CIN",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8053,7 +8038,7 @@
    "season_points": 209.0,
    "season_avg": 17.416666666666668,
    "bye": 6,
-   "percent_rostered": 30.53
+   "percent_rostered": 28.65
   },
   {
    "id": 4379416,
@@ -8062,7 +8047,7 @@
    "nfl_team": "LV",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8084,7 +8069,7 @@
    "season_points": 209.0,
    "season_avg": 17.416666666666668,
    "bye": 13,
-   "percent_rostered": 26.98
+   "percent_rostered": 26.65
   },
   {
    "id": 3129310,
@@ -8093,7 +8078,7 @@
    "nfl_team": "KC",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8115,7 +8100,7 @@
    "season_points": 219.0,
    "season_avg": 18.25,
    "bye": 5,
-   "percent_rostered": 10.31
+   "percent_rostered": 10.57
   },
   {
    "id": 5081807,
@@ -8124,7 +8109,7 @@
    "nfl_team": "WSH",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8146,7 +8131,7 @@
    "season_points": 221.5,
    "season_avg": 18.458333333333332,
    "bye": 7,
-   "percent_rostered": 47.79
+   "percent_rostered": 47.56
   },
   {
    "id": 4870598,
@@ -8155,7 +8140,7 @@
    "nfl_team": "IND",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8177,7 +8162,7 @@
    "season_points": 121.5,
    "season_avg": 12.15,
    "bye": 13,
-   "percent_rostered": 11.0
+   "percent_rostered": 13.26
   },
   {
    "id": 3124890,
@@ -8186,7 +8171,7 @@
    "nfl_team": "NO",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8208,7 +8193,7 @@
    "season_points": 152.5,
    "season_avg": 16.944444444444443,
    "bye": 8,
-   "percent_rostered": 19.38
+   "percent_rostered": 17.41
   },
   {
    "id": 4245273,
@@ -8217,7 +8202,7 @@
    "nfl_team": "NE",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "QUESTIONABLE",
    "locked": false,
    "projections": {
@@ -8239,38 +8224,7 @@
    "season_points": 202.5,
    "season_avg": 16.875,
    "bye": 11,
-   "percent_rostered": 16.63
-  },
-  {
-   "id": 4371961,
-   "name": "Micah McFadden",
-   "position": "LB",
-   "nfl_team": "NYG",
-   "fantasy_team": null,
-   "slot": null,
-   "status": "WAIVERS",
-   "injury": "ACTIVE",
-   "locked": false,
-   "projections": {
-    "14": {
-     "points": 19.1,
-     "source": "espn"
-    },
-    "15": {
-     "points": 19.05,
-     "source": "espn"
-    },
-    "16": {
-     "points": 14.25,
-     "source": "bot"
-    }
-   },
-   "ros_per_game": 14.25,
-   "ros_points": 111.8,
-   "season_points": 130.5,
-   "season_avg": 11.863636363636363,
-   "bye": 8,
-   "percent_rostered": 40.6
+   "percent_rostered": 15.95
   },
   {
    "id": 4249128,
@@ -8279,7 +8233,7 @@
    "nfl_team": "LAR",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8301,7 +8255,7 @@
    "season_points": 192.5,
    "season_avg": 16.041666666666668,
    "bye": 11,
-   "percent_rostered": 49.38
+   "percent_rostered": 50.36
   },
   {
    "id": 4602699,
@@ -8310,7 +8264,7 @@
    "nfl_team": "HOU",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8332,7 +8286,7 @@
    "season_points": 153.5,
    "season_avg": 12.791666666666666,
    "bye": 8,
-   "percent_rostered": 36.45
+   "percent_rostered": 36.5
   },
   {
    "id": 4259493,
@@ -8341,7 +8295,7 @@
    "nfl_team": "GB",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8363,7 +8317,7 @@
    "season_points": 161.0,
    "season_avg": 13.416666666666666,
    "bye": 11,
-   "percent_rostered": 12.78
+   "percent_rostered": 13.34
   },
   {
    "id": 4575431,
@@ -8372,7 +8326,7 @@
    "nfl_team": "SEA",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8394,7 +8348,7 @@
    "season_points": 149.0,
    "season_avg": 12.416666666666666,
    "bye": 11,
-   "percent_rostered": 29.47
+   "percent_rostered": 29.18
   },
   {
    "id": 4241223,
@@ -8403,7 +8357,7 @@
    "nfl_team": "HOU",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8425,7 +8379,7 @@
    "season_points": 113.5,
    "season_avg": 11.35,
    "bye": 8,
-   "percent_rostered": 16.57
+   "percent_rostered": 16.18
   },
   {
    "id": 4912847,
@@ -8434,7 +8388,7 @@
    "nfl_team": "TB",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8456,7 +8410,7 @@
    "season_points": 132.5,
    "season_avg": 12.045454545454545,
    "bye": 10,
-   "percent_rostered": 28.57
+   "percent_rostered": 27.95
   },
   {
    "id": 4682618,
@@ -8465,7 +8419,7 @@
    "nfl_team": "PHI",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8487,7 +8441,7 @@
    "season_points": 150.0,
    "season_avg": 12.5,
    "bye": 10,
-   "percent_rostered": 21.28
+   "percent_rostered": 21.29
   },
   {
    "id": 4869523,
@@ -8496,7 +8450,7 @@
    "nfl_team": "SEA",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8518,7 +8472,7 @@
    "season_points": 104.0,
    "season_avg": 9.454545454545455,
    "bye": 11,
-   "percent_rostered": 40.75
+   "percent_rostered": 40.66
   },
   {
    "id": 4239694,
@@ -8527,7 +8481,7 @@
    "nfl_team": "WSH",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "QUESTIONABLE",
    "locked": false,
    "projections": {
@@ -8549,7 +8503,7 @@
    "season_points": 118.0,
    "season_avg": 13.11111111111111,
    "bye": 7,
-   "percent_rostered": 12.24
+   "percent_rostered": 11.63
   },
   {
    "id": 3873935,
@@ -8558,7 +8512,7 @@
    "nfl_team": "PIT",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8580,7 +8534,7 @@
    "season_points": 118.0,
    "season_avg": 10.727272727272727,
    "bye": 9,
-   "percent_rostered": 12.51
+   "percent_rostered": 12.28
   },
   {
    "id": 4426686,
@@ -8589,7 +8543,7 @@
    "nfl_team": "NYJ",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8611,7 +8565,7 @@
    "season_points": 200.5,
    "season_avg": 16.708333333333332,
    "bye": 13,
-   "percent_rostered": 29.38
+   "percent_rostered": 30.59
   },
   {
    "id": 4428863,
@@ -8620,7 +8574,7 @@
    "nfl_team": "GB",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8642,7 +8596,7 @@
    "season_points": 227.0,
    "season_avg": 18.916666666666668,
    "bye": 11,
-   "percent_rostered": 55.72
+   "percent_rostered": 55.52
   },
   {
    "id": 4575517,
@@ -8651,7 +8605,7 @@
    "nfl_team": "BAL",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8673,7 +8627,7 @@
    "season_points": 192.0,
    "season_avg": 16.0,
    "bye": 13,
-   "percent_rostered": 58.33
+   "percent_rostered": 60.21
   },
   {
    "id": 4692025,
@@ -8682,7 +8636,7 @@
    "nfl_team": "DET",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8704,7 +8658,7 @@
    "season_points": 92.0,
    "season_avg": 13.142857142857142,
    "bye": 6,
-   "percent_rostered": 43.21
+   "percent_rostered": 42.91
   },
   {
    "id": 4954445,
@@ -8713,7 +8667,7 @@
    "nfl_team": "CHI",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8735,7 +8689,7 @@
    "season_points": 182.0,
    "season_avg": 15.166666666666666,
    "bye": 10,
-   "percent_rostered": 37.66
+   "percent_rostered": 37.17
   },
   {
    "id": 4043169,
@@ -8744,7 +8698,7 @@
    "nfl_team": "LV",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8766,7 +8720,7 @@
    "season_points": 178.5,
    "season_avg": 14.875,
    "bye": 13,
-   "percent_rostered": 33.26
+   "percent_rostered": 33.46
   },
   {
    "id": 4685617,
@@ -8775,7 +8729,7 @@
    "nfl_team": "TEN",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8797,7 +8751,7 @@
    "season_points": 150.5,
    "season_avg": 15.05,
    "bye": 9,
-   "percent_rostered": 11.77
+   "percent_rostered": 11.05
   },
   {
    "id": 3125248,
@@ -8806,7 +8760,7 @@
    "nfl_team": "WSH",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8815,7 +8769,7 @@
      "source": "espn"
     },
     "15": {
-     "points": 13.73,
+     "points": 13.72,
      "source": "espn"
     },
     "16": {
@@ -8828,7 +8782,7 @@
    "season_points": 189.0,
    "season_avg": 15.75,
    "bye": 7,
-   "percent_rostered": 8.41
+   "percent_rostered": 10.31
   },
   {
    "id": 4426403,
@@ -8837,7 +8791,7 @@
    "nfl_team": "WSH",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8859,7 +8813,7 @@
    "season_points": 116.5,
    "season_avg": 12.944444444444445,
    "bye": 7,
-   "percent_rostered": 24.37
+   "percent_rostered": 23.27
   },
   {
    "id": 4046537,
@@ -8868,7 +8822,7 @@
    "nfl_team": "MIN",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8890,7 +8844,7 @@
    "season_points": 165.5,
    "season_avg": 13.791666666666666,
    "bye": 6,
-   "percent_rostered": 24.95
+   "percent_rostered": 23.43
   },
   {
    "id": -16012,
@@ -8899,7 +8853,7 @@
    "nfl_team": "KC",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8921,38 +8875,7 @@
    "season_points": 86.0,
    "season_avg": 7.166666666666667,
    "bye": 5,
-   "percent_rostered": 59.68
-  },
-  {
-   "id": -16030,
-   "name": "Jaguars D/ST",
-   "position": "D/ST",
-   "nfl_team": "JAX",
-   "fantasy_team": null,
-   "slot": null,
-   "status": "WAIVERS",
-   "injury": "ACTIVE",
-   "locked": false,
-   "projections": {
-    "14": {
-     "points": 6.81,
-     "source": "espn"
-    },
-    "15": {
-     "points": 5.88,
-     "source": "espn"
-    },
-    "16": {
-     "points": 5.66,
-     "source": "bot"
-    }
-   },
-   "ros_per_game": 5.66,
-   "ros_points": 41.1,
-   "season_points": 78.0,
-   "season_avg": 6.5,
-   "bye": 7,
-   "percent_rostered": 65.92
+   "percent_rostered": 59.04
   },
   {
    "id": -16019,
@@ -8961,7 +8884,7 @@
    "nfl_team": "NYG",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -8970,20 +8893,20 @@
      "source": "espn"
     },
     "15": {
-     "points": 7.23,
+     "points": 7.15,
      "source": "espn"
     },
     "16": {
-     "points": 4.93,
+     "points": 4.92,
      "source": "bot"
     }
    },
-   "ros_per_game": 4.93,
-   "ros_points": 38.2,
+   "ros_per_game": 4.92,
+   "ros_points": 38.1,
    "season_points": 66.0,
    "season_avg": 5.5,
    "bye": 8,
-   "percent_rostered": 17.1
+   "percent_rostered": 16.1
   },
   {
    "id": -16033,
@@ -8992,7 +8915,7 @@
    "nfl_team": "BAL",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9014,7 +8937,7 @@
    "season_points": 53.0,
    "season_avg": 4.416666666666667,
    "bye": 13,
-   "percent_rostered": 37.64
+   "percent_rostered": 37.89
   },
   {
    "id": -16002,
@@ -9023,7 +8946,7 @@
    "nfl_team": "BUF",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9045,7 +8968,7 @@
    "season_points": 72.0,
    "season_avg": 6.0,
    "bye": 7,
-   "percent_rostered": 75.21
+   "percent_rostered": 67.59
   },
   {
    "id": -16021,
@@ -9054,7 +8977,7 @@
    "nfl_team": "PHI",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9076,7 +8999,7 @@
    "season_points": 43.0,
    "season_avg": 3.5833333333333335,
    "bye": 10,
-   "percent_rostered": 58.97
+   "percent_rostered": 50.26
   },
   {
    "id": -16029,
@@ -9085,7 +9008,7 @@
    "nfl_team": "CAR",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9098,16 +9021,78 @@
      "source": "espn"
     },
     "16": {
-     "points": 4.25,
+     "points": 4.26,
      "source": "bot"
     }
    },
-   "ros_per_game": 4.25,
+   "ros_per_game": 4.26,
    "ros_points": 30.9,
    "season_points": 48.0,
    "season_avg": 4.0,
    "bye": 5,
-   "percent_rostered": 11.6
+   "percent_rostered": 15.58
+  },
+  {
+   "id": -16013,
+   "name": "Raiders D/ST",
+   "position": "D/ST",
+   "nfl_team": "LV",
+   "fantasy_team": null,
+   "slot": null,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE",
+   "locked": false,
+   "projections": {
+    "14": {
+     "points": 6.16,
+     "source": "espn"
+    },
+    "15": {
+     "points": 3.37,
+     "source": "espn"
+    },
+    "16": {
+     "points": 4.37,
+     "source": "bot"
+    }
+   },
+   "ros_per_game": 4.37,
+   "ros_points": 30.9,
+   "season_points": 53.0,
+   "season_avg": 4.416666666666667,
+   "bye": 13,
+   "percent_rostered": 9.59
+  },
+  {
+   "id": -16004,
+   "name": "Bengals D/ST",
+   "position": "D/ST",
+   "nfl_team": "CIN",
+   "fantasy_team": null,
+   "slot": null,
+   "status": "WAIVERS",
+   "injury": "ACTIVE",
+   "locked": false,
+   "projections": {
+    "14": {
+     "points": 3.36,
+     "source": "espn"
+    },
+    "15": {
+     "points": 5.13,
+     "source": "espn"
+    },
+    "16": {
+     "points": 4.21,
+     "source": "bot"
+    }
+   },
+   "ros_per_game": 4.21,
+   "ros_points": 30.0,
+   "season_points": 68.0,
+   "season_avg": 5.666666666666667,
+   "bye": 6,
+   "percent_rostered": 42.39
   },
   {
    "id": -16024,
@@ -9116,7 +9101,7 @@
    "nfl_team": "LAC",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9138,7 +9123,7 @@
    "season_points": 41.0,
    "season_avg": 3.4166666666666665,
    "bye": 7,
-   "percent_rostered": 13.91
+   "percent_rostered": 13.45
   },
   {
    "id": -16017,
@@ -9147,7 +9132,7 @@
    "nfl_team": "NE",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9169,69 +9154,7 @@
    "season_points": 56.0,
    "season_avg": 4.666666666666667,
    "bye": 11,
-   "percent_rostered": 27.63
-  },
-  {
-   "id": -16006,
-   "name": "Cowboys D/ST",
-   "position": "D/ST",
-   "nfl_team": "DAL",
-   "fantasy_team": null,
-   "slot": null,
-   "status": "WAIVERS",
-   "injury": "ACTIVE",
-   "locked": false,
-   "projections": {
-    "14": {
-     "points": 0.0,
-     "source": "espn"
-    },
-    "15": {
-     "points": 2.61,
-     "source": "espn"
-    },
-    "16": {
-     "points": 2.96,
-     "source": "bot"
-    }
-   },
-   "ros_per_game": 2.96,
-   "ros_points": 17.2,
-   "season_points": 19.0,
-   "season_avg": 1.4615384615384615,
-   "bye": 14,
-   "percent_rostered": 10.77
-  },
-  {
-   "id": 4689936,
-   "name": "Jake Bates",
-   "position": "K",
-   "nfl_team": "DET",
-   "fantasy_team": null,
-   "slot": null,
-   "status": "WAIVERS",
-   "injury": "ACTIVE",
-   "locked": false,
-   "projections": {
-    "14": {
-     "points": 11.08,
-     "source": "espn"
-    },
-    "15": {
-     "points": 9.21,
-     "source": "espn"
-    },
-    "16": {
-     "points": 8.89,
-     "source": "bot"
-    }
-   },
-   "ros_per_game": 8.89,
-   "ros_points": 64.9,
-   "season_points": 109.0,
-   "season_avg": 9.083333333333334,
-   "bye": 6,
-   "percent_rostered": 66.35
+   "percent_rostered": 27.35
   },
   {
    "id": 17427,
@@ -9240,7 +9163,7 @@
    "nfl_team": "CHI",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9262,7 +9185,7 @@
    "season_points": 104.0,
    "season_avg": 8.666666666666666,
    "bye": 10,
-   "percent_rostered": 29.09
+   "percent_rostered": 31.66
   },
   {
    "id": 2473037,
@@ -9271,7 +9194,7 @@
    "nfl_team": "SEA",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9293,7 +9216,7 @@
    "season_points": 96.0,
    "season_avg": 8.0,
    "bye": 11,
-   "percent_rostered": 56.0
+   "percent_rostered": 55.08
   },
   {
    "id": 4258620,
@@ -9302,7 +9225,7 @@
    "nfl_team": "CLE",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9324,7 +9247,7 @@
    "season_points": 106.0,
    "season_avg": 8.833333333333334,
    "bye": 11,
-   "percent_rostered": 7.81
+   "percent_rostered": 8.65
   },
   {
    "id": 2985659,
@@ -9333,7 +9256,7 @@
    "nfl_team": "DEN",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9355,7 +9278,7 @@
    "season_points": 96.0,
    "season_avg": 8.0,
    "bye": 10,
-   "percent_rostered": 14.03
+   "percent_rostered": 13.67
   },
   {
    "id": 4034949,
@@ -9364,7 +9287,7 @@
    "nfl_team": "SF",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9386,7 +9309,7 @@
    "season_points": 80.0,
    "season_avg": 6.666666666666667,
    "bye": 8,
-   "percent_rostered": 30.58
+   "percent_rostered": 30.72
   },
   {
    "id": 4363538,
@@ -9395,7 +9318,7 @@
    "nfl_team": "ARI",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9417,7 +9340,7 @@
    "season_points": 116.0,
    "season_avg": 8.923076923076923,
    "bye": 14,
-   "percent_rostered": 13.9
+   "percent_rostered": 12.17
   },
   {
    "id": 3055899,
@@ -9426,7 +9349,7 @@
    "nfl_team": "KC",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9448,7 +9371,7 @@
    "season_points": 85.0,
    "season_avg": 7.7272727272727275,
    "bye": 5,
-   "percent_rostered": 38.65
+   "percent_rostered": 37.25
   },
   {
    "id": 4697745,
@@ -9457,7 +9380,7 @@
    "nfl_team": "BAL",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "INJURY_RESERVE",
    "locked": false,
    "projections": {
@@ -9479,7 +9402,7 @@
    "season_points": 70.0,
    "season_avg": 8.75,
    "bye": 13,
-   "percent_rostered": 14.89
+   "percent_rostered": 14.87
   },
   {
    "id": 4574716,
@@ -9488,7 +9411,7 @@
    "nfl_team": "FA",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9510,7 +9433,7 @@
    "season_points": 30.0,
    "season_avg": 6.0,
    "bye": null,
-   "percent_rostered": 15.01
+   "percent_rostered": 15.13
   },
   {
    "id": 16166,
@@ -9519,7 +9442,7 @@
    "nfl_team": "WSH",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9541,7 +9464,7 @@
    "season_points": 34.0,
    "season_avg": 2.8333333333333335,
    "bye": 7,
-   "percent_rostered": 42.3
+   "percent_rostered": 47.47
   },
   {
    "id": 3686689,
@@ -9550,7 +9473,7 @@
    "nfl_team": "LV",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9572,7 +9495,7 @@
    "season_points": 30.52,
    "season_avg": 2.5433333333333334,
    "bye": 13,
-   "percent_rostered": 52.07
+   "percent_rostered": 52.5
   },
   {
    "id": 3931395,
@@ -9581,7 +9504,7 @@
    "nfl_team": "ATL",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9603,7 +9526,7 @@
    "season_points": 25.0,
    "season_avg": 2.0833333333333335,
    "bye": 11,
-   "percent_rostered": 16.36
+   "percent_rostered": 19.88
   },
   {
    "id": 3115480,
@@ -9612,7 +9535,7 @@
    "nfl_team": "JAX",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9634,7 +9557,7 @@
    "season_points": 23.0,
    "season_avg": 1.9166666666666667,
    "bye": 7,
-   "percent_rostered": 15.71
+   "percent_rostered": 15.55
   },
   {
    "id": 4876013,
@@ -9643,7 +9566,7 @@
    "nfl_team": "MIA",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9665,7 +9588,7 @@
    "season_points": 4.0,
    "season_avg": 1.3333333333333333,
    "bye": 6,
-   "percent_rostered": 7.61
+   "percent_rostered": 9.35
   },
   {
    "id": 4361496,
@@ -9674,7 +9597,7 @@
    "nfl_team": "KC",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9696,7 +9619,7 @@
    "season_points": 21.2,
    "season_avg": 1.7666666666666666,
    "bye": 5,
-   "percent_rostered": 29.99
+   "percent_rostered": 27.74
   },
   {
    "id": 4248789,
@@ -9705,7 +9628,7 @@
    "nfl_team": "GB",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9727,7 +9650,7 @@
    "season_points": 27.0,
    "season_avg": 2.25,
    "bye": 11,
-   "percent_rostered": 20.82
+   "percent_rostered": 20.24
   },
   {
    "id": 3916370,
@@ -9736,7 +9659,7 @@
    "nfl_team": "DET",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9758,7 +9681,7 @@
    "season_points": 28.44,
    "season_avg": 2.37,
    "bye": 6,
-   "percent_rostered": 12.52
+   "percent_rostered": 12.22
   },
   {
    "id": 4427982,
@@ -9767,7 +9690,7 @@
    "nfl_team": "NYJ",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9789,7 +9712,7 @@
    "season_points": 28.0,
    "season_avg": 2.3333333333333335,
    "bye": 13,
-   "percent_rostered": 29.38
+   "percent_rostered": 29.02
   },
   {
    "id": 4570033,
@@ -9798,7 +9721,7 @@
    "nfl_team": "HOU",
    "fantasy_team": null,
    "slot": null,
-   "status": "WAIVERS",
+   "status": "FREEAGENT",
    "injury": "ACTIVE",
    "locked": false,
    "projections": {
@@ -9820,7 +9743,7 @@
    "season_points": 24.0,
    "season_avg": 2.0,
    "bye": 8,
-   "percent_rostered": 19.35
+   "percent_rostered": 18.1
   }
  ]
 }
