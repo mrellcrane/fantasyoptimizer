@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T18:40:35+00:00",
+ "generated_at": "2026-12-09T19:08:56+00:00",
  "league": {
   "id": 473811221,
   "name": "ScreamStream 2024 League",
@@ -17,7 +17,7 @@
    "ties": 0.0,
    "points_for": 1901.1399999999999,
    "playoff_odds": 1.0,
-   "title_odds": 0.267,
+   "title_odds": 0.263,
    "projected_wins": 9.55
   },
   {
@@ -49,9 +49,9 @@
    "losses": 6.0,
    "ties": 0.0,
    "points_for": 1961.26,
-   "playoff_odds": 0.5515,
-   "title_odds": 0.1522,
-   "projected_wins": 7.49
+   "playoff_odds": 0.5968,
+   "title_odds": 0.1715,
+   "projected_wins": 7.54
   },
   {
    "id": 5,
@@ -60,8 +60,8 @@
    "losses": 6.0,
    "ties": 0.0,
    "points_for": 1875.8600000000001,
-   "playoff_odds": 0.2335,
-   "title_odds": 0.0435,
+   "playoff_odds": 0.2112,
+   "title_odds": 0.041,
    "projected_wins": 7.45
   },
   {
@@ -72,7 +72,7 @@
    "ties": 0.0,
    "points_for": 2003.2799999999997,
    "playoff_odds": 1.0,
-   "title_odds": 0.25,
+   "title_odds": 0.2445,
    "projected_wins": 8.75
   },
   {
@@ -83,8 +83,8 @@
    "ties": 0.0,
    "points_for": 1973.6799999999998,
    "playoff_odds": 1.0,
-   "title_odds": 0.2545,
-   "projected_wins": 10.51
+   "title_odds": 0.249,
+   "projected_wins": 10.46
   },
   {
    "id": 8,
@@ -115,15 +115,15 @@
    "losses": 6.0,
    "ties": 0.0,
    "points_for": 1768.9799999999998,
-   "playoff_odds": 0.215,
-   "title_odds": 0.0328,
+   "playoff_odds": 0.192,
+   "title_odds": 0.031,
    "projected_wins": 7.75
   }
  ],
  "asked_trade": null,
  "lineup_check": {
   "week": 14,
-  "best_points": 146.4,
+  "best_points": 151.8,
   "gain": 0.0,
   "swaps": [],
   "next_week": 15,
@@ -132,124 +132,10 @@
  "moves": [],
  "pickup_ideas": [
   {
-   "add": "Jacob Rodriguez",
-   "drop": null,
-   "season_points": 16.7,
-   "title_odds": 1.9250000000000016,
-   "waiver": false,
-   "start_weeks": [
-    14,
-    16,
-    17,
-    18
-   ],
-   "patch": false,
-   "wait": false
-  },
-  {
-   "add": "Payton Wilson",
-   "drop": null,
-   "season_points": 11.6,
-   "title_odds": 1.4500000000000013,
-   "waiver": true,
-   "start_weeks": [
-    14,
-    16,
-    17,
-    18
-   ],
-   "patch": false,
-   "wait": false
-  },
-  {
-   "add": "Barrett Carter",
-   "drop": null,
-   "season_points": 5.4,
-   "title_odds": 0.9750000000000009,
-   "waiver": false,
-   "start_weeks": [
-    14,
-    16,
-    17,
-    18
-   ],
-   "patch": false,
-   "wait": false
-  },
-  {
-   "add": "Cedric Gray",
-   "drop": null,
-   "season_points": 5.2,
-   "title_odds": 1.0000000000000009,
-   "waiver": false,
-   "start_weeks": [
-    14
-   ],
-   "patch": false,
-   "wait": false
-  },
-  {
-   "add": "Quay Walker",
-   "drop": null,
-   "season_points": 4.8,
-   "title_odds": 0.7000000000000006,
-   "waiver": false,
-   "start_weeks": [
-    14,
-    16,
-    17,
-    18
-   ],
-   "patch": false,
-   "wait": false
-  },
-  {
-   "add": "CJ Allen",
-   "drop": null,
-   "season_points": 4.1,
-   "title_odds": 0.8250000000000007,
-   "waiver": false,
-   "start_weeks": [
-    14
-   ],
-   "patch": false,
-   "wait": false
-  },
-  {
-   "add": "Sonny Styles",
-   "drop": null,
-   "season_points": 3.3,
-   "title_odds": 0.6000000000000005,
-   "waiver": false,
-   "start_weeks": [
-    14,
-    16,
-    17,
-    18
-   ],
-   "patch": false,
-   "wait": false
-  },
-  {
-   "add": "Drue Tranquill",
-   "drop": null,
-   "season_points": 3.1,
-   "title_odds": 0.6750000000000006,
-   "waiver": false,
-   "start_weeks": [
-    14,
-    16,
-    17,
-    18
-   ],
-   "patch": false,
-   "wait": false
-  },
-  {
    "add": "Tress Way",
-   "drop": null,
+   "drop": "David Montgomery",
    "season_points": 2.2,
-   "title_odds": 0.37500000000000033,
+   "title_odds": 0.27499999999999747,
    "waiver": false,
    "start_weeks": [
     14,
@@ -263,9 +149,9 @@
   },
   {
    "add": "AJ Cole",
-   "drop": null,
+   "drop": "David Montgomery",
    "season_points": 1.5,
-   "title_odds": 0.2250000000000002,
+   "title_odds": 0.22499999999999742,
    "waiver": false,
    "start_weeks": [
     14,
@@ -278,22 +164,62 @@
    "wait": false
   },
   {
-   "add": "Kyle Hamilton",
-   "drop": null,
+   "add": "Jack Browning",
+   "drop": "David Montgomery",
    "season_points": 0.9,
-   "title_odds": 0.30000000000000027,
+   "title_odds": 0.12499999999999734,
    "waiver": false,
    "start_weeks": [
-    14
+    14,
+    15
    ],
-   "patch": true,
+   "patch": false,
+   "wait": false
+  },
+  {
+   "add": "Logan Cooke",
+   "drop": "David Montgomery",
+   "season_points": 0.7,
+   "title_odds": 0.14999999999999736,
+   "waiver": false,
+   "start_weeks": [
+    14,
+    15
+   ],
+   "patch": false,
+   "wait": false
+  },
+  {
+   "add": "Jake Bailey",
+   "drop": "David Montgomery",
+   "season_points": 0.7,
+   "title_odds": 0.17499999999999738,
+   "waiver": false,
+   "start_weeks": [
+    14,
+    15
+   ],
+   "patch": false,
+   "wait": false
+  },
+  {
+   "add": "Matt Araiza",
+   "drop": "David Montgomery",
+   "season_points": 0.3,
+   "title_odds": 0.07499999999999729,
+   "waiver": false,
+   "start_weeks": [
+    14,
+    15
+   ],
+   "patch": false,
    "wait": false
   },
   {
    "add": "Anthony Richardson Sr.",
-   "drop": null,
+   "drop": "David Montgomery",
    "season_points": 0.8,
-   "title_odds": 0.10000000000000009,
+   "title_odds": 0.04999999999999727,
    "waiver": false,
    "start_weeks": [
     15
@@ -303,12 +229,24 @@
   },
   {
    "add": "Jack Fox",
-   "drop": null,
+   "drop": "David Montgomery",
    "season_points": 0.8,
-   "title_odds": 0.10000000000000009,
+   "title_odds": 0.04999999999999727,
    "waiver": false,
    "start_weeks": [
     15
+   ],
+   "patch": true,
+   "wait": false
+  },
+  {
+   "add": "Daniel Whelan",
+   "drop": "David Montgomery",
+   "season_points": 0.0,
+   "title_odds": 0.0,
+   "waiver": false,
+   "start_weeks": [
+    14
    ],
    "patch": true,
    "wait": false
@@ -2466,7 +2404,7 @@
    "position": "LB",
    "nfl_team": "PHI",
    "fantasy_team": "Elliott Eats Everyone",
-   "slot": "DP",
+   "slot": "BE",
    "status": "ONTEAM",
    "injury": "QUESTIONABLE",
    "locked": false,
@@ -2583,6 +2521,37 @@
    "season_avg": 8.496666666666668,
    "bye": 13,
    "percent_rostered": 36.8
+  },
+  {
+   "id": 4566094,
+   "name": "Jacob Rodriguez",
+   "position": "LB",
+   "nfl_team": "MIA",
+   "fantasy_team": "Elliott Eats Everyone",
+   "slot": "DP",
+   "status": "ONTEAM",
+   "injury": "ACTIVE",
+   "locked": false,
+   "projections": {
+    "14": {
+     "points": 20.57,
+     "source": "espn"
+    },
+    "15": {
+     "points": 19.93,
+     "source": "espn"
+    },
+    "16": {
+     "points": 18.38,
+     "source": "bot"
+    }
+   },
+   "ros_per_game": 18.38,
+   "ros_points": 133.2,
+   "season_points": 247.0,
+   "season_avg": 20.583333333333332,
+   "bye": 6,
+   "percent_rostered": 70.53
   },
   {
    "id": 4242335,
@@ -7917,37 +7886,6 @@
    "percent_rostered": 32.58
   },
   {
-   "id": 4566094,
-   "name": "Jacob Rodriguez",
-   "position": "LB",
-   "nfl_team": "MIA",
-   "fantasy_team": null,
-   "slot": null,
-   "status": "FREEAGENT",
-   "injury": "ACTIVE",
-   "locked": false,
-   "projections": {
-    "14": {
-     "points": 20.57,
-     "source": "espn"
-    },
-    "15": {
-     "points": 19.93,
-     "source": "espn"
-    },
-    "16": {
-     "points": 18.38,
-     "source": "bot"
-    }
-   },
-   "ros_per_game": 18.38,
-   "ros_points": 133.2,
-   "season_points": 247.0,
-   "season_avg": 20.583333333333332,
-   "bye": 6,
-   "percent_rostered": 70.53
-  },
-  {
    "id": 4361652,
    "name": "Payton Wilson",
    "position": "LB",
@@ -8225,6 +8163,37 @@
    "season_avg": 16.875,
    "bye": 11,
    "percent_rostered": 15.95
+  },
+  {
+   "id": 4371961,
+   "name": "Micah McFadden",
+   "position": "LB",
+   "nfl_team": "NYG",
+   "fantasy_team": null,
+   "slot": null,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE",
+   "locked": false,
+   "projections": {
+    "14": {
+     "points": 19.1,
+     "source": "espn"
+    },
+    "15": {
+     "points": 19.05,
+     "source": "espn"
+    },
+    "16": {
+     "points": 14.25,
+     "source": "bot"
+    }
+   },
+   "ros_per_game": 14.25,
+   "ros_points": 111.8,
+   "season_points": 130.5,
+   "season_avg": 11.863636363636363,
+   "bye": 8,
+   "percent_rostered": 38.76
   },
   {
    "id": 4249128,
