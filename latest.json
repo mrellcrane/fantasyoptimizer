@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:56:22+00:00",
+ "generated_at": "2026-12-16T16:02:37+00:00",
  "league": {
   "id": 473811221,
   "name": "ScreamStream 2024 League",
@@ -17,7 +17,7 @@
    "ties": 0.0,
    "points_for": 2064.42,
    "playoff_odds": 1.0,
-   "title_odds": 0.2335,
+   "title_odds": 0.233,
    "projected_wins": 10.0
   },
   {
@@ -50,7 +50,7 @@
    "ties": 0.0,
    "points_for": 2085.4,
    "playoff_odds": 1.0,
-   "title_odds": 0.2475,
+   "title_odds": 0.2495,
    "projected_wins": 8.0
   },
   {
@@ -72,7 +72,7 @@
    "ties": 0.0,
    "points_for": 2199.62,
    "playoff_odds": 1.0,
-   "title_odds": 0.2858,
+   "title_odds": 0.2868,
    "projected_wins": 9.0
   },
   {
@@ -83,7 +83,7 @@
    "ties": 0.0,
    "points_for": 2086.66,
    "playoff_odds": 1.0,
-   "title_odds": 0.2333,
+   "title_odds": 0.2308,
    "projected_wins": 10.0
   },
   {
@@ -123,7 +123,7 @@
  "asked_trade": null,
  "lineup_check": {
   "week": 15,
-  "best_points": 147.8,
+  "best_points": 148.9,
   "gain": 0.5,
   "swaps": [],
   "next_week": 16,
@@ -133,9 +133,9 @@
  "pickup_ideas": [
   {
    "add": "Jeremiah Trotter Jr.",
-   "drop": "Lamar Jackson",
+   "drop": "Dominic Zvada",
    "season_points": 1.8,
-   "title_odds": 0.27499999999999747,
+   "title_odds": 0.20000000000000018,
    "waiver": true,
    "start_weeks": [
     16
@@ -144,22 +144,10 @@
    "wait": false
   },
   {
-   "add": "Anthony Richardson Sr.",
-   "drop": "Lamar Jackson",
-   "season_points": 1.5,
-   "title_odds": 0.20000000000000018,
-   "waiver": false,
-   "start_weeks": [
-    15
-   ],
-   "patch": false,
-   "wait": false
-  },
-  {
    "add": "Chargers D/ST",
    "drop": "Buccaneers D/ST",
    "season_points": 0.6,
-   "title_odds": 0.025000000000000022,
+   "title_odds": 0.07499999999999729,
    "waiver": false,
    "start_weeks": [
     16
@@ -169,9 +157,9 @@
   },
   {
    "add": "Jack Fox",
-   "drop": "Lamar Jackson",
+   "drop": "Dominic Zvada",
    "season_points": 0.2,
-   "title_odds": 0.0,
+   "title_odds": 0.050000000000000044,
    "waiver": false,
    "start_weeks": [
     15
@@ -181,9 +169,9 @@
   },
   {
    "add": "Cairo Santos",
-   "drop": "Lamar Jackson",
+   "drop": "Dominic Zvada",
    "season_points": 0.2,
-   "title_odds": 0.0,
+   "title_odds": 0.050000000000000044,
    "waiver": false,
    "start_weeks": [
     16
@@ -2153,37 +2141,6 @@
    "percent_rostered": 97.21
   },
   {
-   "id": 3916387,
-   "name": "Lamar Jackson",
-   "position": "QB",
-   "nfl_team": "BAL",
-   "fantasy_team": "Elliott Eats Everyone",
-   "slot": "BE",
-   "status": "ONTEAM",
-   "injury": "INJURY_RESERVE",
-   "locked": false,
-   "projections": {
-    "15": {
-     "points": 0.0,
-     "source": "espn"
-    },
-    "16": {
-     "points": 0.0,
-     "source": "espn"
-    },
-    "17": {
-     "points": 0.0,
-     "source": "bot"
-    }
-   },
-   "ros_per_game": 15.82,
-   "ros_points": 0.0,
-   "season_points": 79.08,
-   "season_avg": 15.815999999999999,
-   "bye": 13,
-   "percent_rostered": 68.25
-  },
-  {
    "id": 4589212,
    "name": "Jeremy Crawshaw",
    "position": "P",
@@ -2251,7 +2208,7 @@
    "position": "QB",
    "nfl_team": "DEN",
    "fantasy_team": "Elliott Eats Everyone",
-   "slot": "QB",
+   "slot": "BE",
    "status": "ONTEAM",
    "injury": "ACTIVE",
    "locked": false,
@@ -2492,6 +2449,37 @@
    "season_avg": 6.923076923076923,
    "bye": 5,
    "percent_rostered": 68.21
+  },
+  {
+   "id": 4429084,
+   "name": "Anthony Richardson Sr.",
+   "position": "QB",
+   "nfl_team": "IND",
+   "fantasy_team": "Elliott Eats Everyone",
+   "slot": "QB",
+   "status": "ONTEAM",
+   "injury": "ACTIVE",
+   "locked": false,
+   "projections": {
+    "15": {
+     "points": 19.92,
+     "source": "espn"
+    },
+    "16": {
+     "points": 16.05,
+     "source": "espn"
+    },
+    "17": {
+     "points": 13.51,
+     "source": "bot"
+    }
+   },
+   "ros_per_game": 13.51,
+   "ros_points": 94.5,
+   "season_points": 44.84,
+   "season_avg": 8.968,
+   "bye": 13,
+   "percent_rostered": 34.5
   },
   {
    "id": 4242335,
@@ -5997,37 +5985,6 @@
    "percent_rostered": 33.28
   },
   {
-   "id": 4429084,
-   "name": "Anthony Richardson Sr.",
-   "position": "QB",
-   "nfl_team": "IND",
-   "fantasy_team": null,
-   "slot": null,
-   "status": "FREEAGENT",
-   "injury": "ACTIVE",
-   "locked": false,
-   "projections": {
-    "15": {
-     "points": 19.92,
-     "source": "espn"
-    },
-    "16": {
-     "points": 16.05,
-     "source": "espn"
-    },
-    "17": {
-     "points": 13.51,
-     "source": "bot"
-    }
-   },
-   "ros_per_game": 13.51,
-   "ros_points": 94.5,
-   "season_points": 44.84,
-   "season_avg": 8.968,
-   "bye": 13,
-   "percent_rostered": 34.5
-  },
-  {
    "id": 15864,
    "name": "Geno Smith",
    "position": "QB",
@@ -6243,6 +6200,37 @@
    "season_avg": 12.263333333333335,
    "bye": 6,
    "percent_rostered": 19.5
+  },
+  {
+   "id": 3916387,
+   "name": "Lamar Jackson",
+   "position": "QB",
+   "nfl_team": "BAL",
+   "fantasy_team": null,
+   "slot": null,
+   "status": "WAIVERS",
+   "injury": "INJURY_RESERVE",
+   "locked": false,
+   "projections": {
+    "15": {
+     "points": 0.0,
+     "source": "espn"
+    },
+    "16": {
+     "points": 0.0,
+     "source": "espn"
+    },
+    "17": {
+     "points": 0.0,
+     "source": "bot"
+    }
+   },
+   "ros_per_game": 15.82,
+   "ros_points": 0.0,
+   "season_points": 79.08,
+   "season_avg": 15.815999999999999,
+   "bye": 13,
+   "percent_rostered": 68.25
   },
   {
    "id": 4040715,

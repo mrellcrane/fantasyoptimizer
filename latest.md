@@ -2,11 +2,11 @@
 
 **Live run.** Moves below were sent to ESPN.
 
-**Elliott Eats Everyone** is 8-6. Playoff odds **100.0%**, title odds **24.8%**, projected 8.0 wins.
+**Elliott Eats Everyone** is 8-6. Playoff odds **100.0%**, title odds **24.9%**, projected 8.0 wins.
 
 ## Lineup check
 
-**Week 15:** your lineup is already your best one (147.8 projected points).
+**Week 15:** your lineup is already your best one (148.9 projected points).
 
 **Week 16:** no byes or injuries among your starters.
 
@@ -17,7 +17,7 @@
 
 | Slot | Player | NFL | Status | Wk 15 | Wk 16 | Wk 17 | ROS/gm | Bye |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| QB | Bo Nix (QB) | DEN |  | 18.9 | 15.4 | ~16.0 | 16.0 | 10 |
+| QB | Anthony Richardson Sr. (QB) | IND |  | 19.9 | 16.1 | ~13.5 | 13.5 | 13 |
 | RB | Ashton Jeanty (RB) | LV |  | 15.1 | 18.6 | ~14.9 | 14.9 | 13 |
 | RB | Jahmyr Gibbs (RB) | DET | Questionable | 22.2 | 27.0 | ~23.0 | 23.0 | 6 |
 | WR | DeVonta Smith (WR) | PHI |  | 14.1 | 15.1 | ~13.9 | 13.9 | 10 |
@@ -28,12 +28,12 @@
 | D/ST | Buccaneers D/ST (D/ST) | TB |  | 7.9 | 6.1 | ~6.5 | 6.5 | 10 |
 | K | Will Reichard (K) | MIN |  | 10.2 | 10.2 | ~8.8 | 8.8 | 6 |
 | P | Tress Way (P) | WSH |  | 2.9 | 3.7 | ~2.5 | 2.5 | 7 |
+| BE | Bo Nix (QB) | DEN |  | 18.9 | 15.4 | ~16.0 | 16.0 | 10 |
 | BE | Chiefs D/ST (D/ST) | KC |  | 8.3 | 3.5 | ~6.7 | 6.7 | 5 |
 | BE | Dominic Zvada (K) | NYG |  | 8.7 | 8.7 | ~7.9 | 7.9 | 8 |
 | BE | Drake Maye (QB) | NE | Out | 0.0 | 0.0 | ~18.4 | 18.4 | 11 |
 | BE | Fernando Mendoza (QB) | LV |  | 14.4 | 21.1 | ~11.9 | 11.9 | 13 |
 | BE | Jeremy Crawshaw (P) | DEN |  | 2.6 | 3.0 | ~2.6 | 2.6 | 10 |
-| BE | Lamar Jackson (QB) | BAL | Injury Reserve | 0.0 | 0.0 | ~0.0 | 15.8 | 13 |
 | BE | Travis Etienne Jr. (RB) | NO |  | 12.7 | 15.2 | ~11.8 | 11.8 | 8 |
 | IR | Davante Adams (WR) | LAR | Injury Reserve | 0.0 | 0.0 | ~0.0 | 12.8 | 11 |
 
@@ -43,11 +43,10 @@ _Alternatives, best first (at most two per position). Suggestions only: the bot 
 
 | Add | Drop | Type | Starts | Season pts | Title odds | Note |
 |---|---|---|---|---:|---:|---|
-| Jeremiah Trotter Jr. (LB) | Lamar Jackson (QB) | Waiver | 1 of 4 (wk 16) | +1.8 | +0.3% | Small gain: optional (the bot won't make it) |
-| Anthony Richardson Sr. (QB) | Lamar Jackson (QB) | Free agent | 1 of 4 (wk 15) | +1.5 | +0.2% | Small gain: optional (the bot won't make it) |
-| Chargers D/ST (D/ST) | Buccaneers D/ST (D/ST) | Free agent | 1 of 4 (wk 16) | +0.6 | +0.0% | Next week's stream: make it after Buccaneers D/ST plays this week |
-| Jack Fox (P) | Lamar Jackson (QB) | Free agent | 1 of 4 (wk 15) | +0.2 | +0.0% | Only fills wk 15: add it that week |
-| Cairo Santos (K) | Lamar Jackson (QB) | Free agent | 1 of 4 (wk 16) | +0.2 | +0.0% | Only fills wk 16: add it that week |
+| Jeremiah Trotter Jr. (LB) | Dominic Zvada (K) | Waiver | 1 of 4 (wk 16) | +1.8 | +0.2% | Small gain: optional (the bot won't make it) |
+| Chargers D/ST (D/ST) | Buccaneers D/ST (D/ST) | Free agent | 1 of 4 (wk 16) | +0.6 | +0.1% | Next week's stream: make it after Buccaneers D/ST plays this week |
+| Jack Fox (P) | Dominic Zvada (K) | Free agent | 1 of 4 (wk 15) | +0.2 | +0.1% | Only fills wk 15: add it that week |
+| Cairo Santos (K) | Dominic Zvada (K) | Free agent | 1 of 4 (wk 16) | +0.2 | +0.1% | Only fills wk 16: add it that week |
 
 ## Best available players (top 3 per position)
 
@@ -56,8 +55,8 @@ _Would start = weeks he'd make your best lineup if you added him._
 | Pos | Player | NFL | Status | Wk 15 | Wk 16 | Wk 17 | ROS/gm | Bye | Rostered | Would start |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|---|
 | QB | Baker Mayfield | TB | FA | 18.0 | 16.8 | ~15.0 | 15.0 | 10 | 33% | 0 of 4 |
-| QB | Anthony Richardson Sr. | IND | FA | 19.9 | 16.1 | ~13.5 | 13.5 | 13 | 34% | 1 of 4 (wk 15) |
 | QB | Geno Smith | NYJ | FA | 17.1 | 15.6 | ~14.1 | 14.1 | 13 | 14% | 0 of 4 |
+| QB | Justin Herbert | LAC | FA | 14.2 | 16.1 | ~14.0 | 14.0 | 7 | 33% | 0 of 4 |
 | RB | RJ Harvey | DEN | FA | 12.1 | 11.1 | ~10.8 | 10.8 | 10 | 70% | 0 of 4 |
 | RB | Braelon Allen | NYJ | FA | 11.0 | 10.5 | ~8.9 | 8.9 | 13 | 62% | 0 of 4 |
 | RB | Jordan Mason | MIN | FA | 9.0 | 9.0 | ~8.4 | 8.4 | 6 | 64% | 0 of 4 |
@@ -96,10 +95,10 @@ _Would start = weeks he'd make your best lineup if you added him._
 
 | Team | Record | Proj. wins | Playoffs | Title |
 |---|---|---:|---:|---:|
-| C-Hawks | 9-5 | 9.0 | 100.0% | 28.6% |
-| **Elliott Eats Everyone** | 8-6 | 8.0 | 100.0% | 24.8% |
-| Team Leigh | 10-4 | 10.0 | 100.0% | 23.4% |
-| Kat's Top-Notch Team | 10-4 | 10.0 | 100.0% | 23.3% |
+| C-Hawks | 9-5 | 9.0 | 100.0% | 28.7% |
+| **Elliott Eats Everyone** | 8-6 | 8.0 | 100.0% | 24.9% |
+| Team Leigh | 10-4 | 10.0 | 100.0% | 23.3% |
+| Kat's Top-Notch Team | 10-4 | 10.0 | 100.0% | 23.1% |
 | Marcus's Magnificent Team | 4-10 | 4.0 | 100.0% | 0.0% |
 | Alexandra's Halftime Show  | 5-9 | 5.0 | 100.0% | 0.0% |
 | The (Jordan) Love Train | 7-7 | 7.0 | 100.0% | 0.0% |
