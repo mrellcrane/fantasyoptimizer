@@ -2,17 +2,16 @@
 
 **Live run.** Moves below were sent to ESPN.
 
-**Elliott Eats Everyone** is 8-6. Playoff odds **100.0%**, title odds **25.6%**, projected 8.0 wins.
+**Elliott Eats Everyone** is 8-6. Playoff odds **100.0%**, title odds **24.5%**, projected 8.0 wins.
 
 ## Lineup check
 
-**Week 15: swaps worth +4.6 projected points** (the bot already made them)
-- Start **Jacob Rodriguez** (19.9) over **Jeremiah Trotter Jr.** (15.4)
+**Week 15:** your lineup is already your best one (147.4 projected points).
 
 **Week 16:** no byes or injuries among your starters.
 
 ## Moves
-- **SENT** Lineup (+4.6 projected pts this week): start Jacob Rodriguez over Jeremiah Trotter Jr. (EXECUTED)
+- **PENDING** Claim on ESPN: Chiefs D/ST (D/ST), drop Jeremiah Trotter Jr. (LB)
 
 ## Your roster
 
@@ -25,14 +24,14 @@
 | WR | Travis Hunter (WR) | JAX |  | 14.3 | 15.1 | ~11.2 | 11.2 | 7 |
 | TE | Isaiah Likely (TE) | NYG |  | 12.5 | 13.4 | ~12.1 | 12.1 | 8 |
 | FLEX | Christian Watson (WR) | GB |  | 16.6 | 15.4 | ~14.4 | 14.4 | 11 |
-| DP | Jeremiah Trotter Jr. (LB) | PHI | Questionable | 20.8 | 21.0 | ~15.8 | 15.8 | 10 |
+| DP | Jacob Rodriguez (LB) | MIA |  | 19.9 | 19.8 | ~18.0 | 18.0 | 6 |
 | D/ST | Buccaneers D/ST (D/ST) | TB |  | 7.9 | 6.1 | ~6.5 | 6.5 | 10 |
 | K | Will Reichard (K) | MIN |  | 10.2 | 10.2 | ~8.8 | 8.8 | 6 |
 | P | Tress Way (P) | WSH |  | 2.9 | 3.7 | ~2.5 | 2.5 | 7 |
 | BE | Dominic Zvada (K) | NYG |  | 8.7 | 8.7 | ~7.9 | 7.9 | 8 |
 | BE | Drake Maye (QB) | NE | Out | 0.0 | 0.0 | ~18.4 | 18.4 | 11 |
 | BE | Fernando Mendoza (QB) | LV |  | 14.4 | 21.1 | ~11.9 | 11.9 | 13 |
-| BE | Jacob Rodriguez (LB) | MIA |  | 19.9 | 19.8 | ~18.0 | 18.0 | 6 |
+| BE | Jeremiah Trotter Jr. (LB) | PHI | Questionable | 20.8 | 21.0 | ~15.8 | 15.8 | 10 |
 | BE | Jeremy Crawshaw (P) | DEN |  | 2.6 | 3.0 | ~2.6 | 2.6 | 10 |
 | BE | Lamar Jackson (QB) | BAL | Injury Reserve | 0.0 | 0.0 | ~0.0 | 15.8 | 13 |
 | BE | Travis Etienne Jr. (RB) | NO |  | 12.7 | 15.2 | ~11.8 | 11.8 | 8 |
@@ -45,8 +44,8 @@ _Alternatives, best first (at most two per position). Suggestions only: the bot 
 | Add | Drop | Type | Starts | Season pts | Title odds | Note |
 |---|---|---|---|---:|---:|---|
 | Anthony Richardson Sr. (QB) | Lamar Jackson (QB) | Waiver | 1 of 4 (wk 15) | +1.5 | +0.2% | Small gain: optional (the bot won't make it) |
-| Jack Fox (P) | Lamar Jackson (QB) | Waiver | 1 of 4 (wk 15) | +0.2 | +0.0% | Only fills wk 15: add it that week |
-| Cairo Santos (K) | Lamar Jackson (QB) | Waiver | 1 of 4 (wk 16) | +0.2 | +0.0% | Only fills wk 16: add it that week |
+| Jack Fox (P) | Lamar Jackson (QB) | Waiver | 1 of 4 (wk 15) | +0.2 | +0.1% | Only fills wk 15: add it that week |
+| Cairo Santos (K) | Lamar Jackson (QB) | Waiver | 1 of 4 (wk 16) | +0.2 | +0.1% | Only fills wk 16: add it that week |
 
 ## Best available players (top 3 per position)
 
@@ -65,7 +64,7 @@ _Would start = weeks he'd make your best lineup if you added him._
 | WR | Jakobi Meyers | JAX | Waivers | 10.3 | 12.0 | ~9.9 | 9.9 | 7 | 82% | 0 of 4 |
 | TE | Kyle Pitts Sr. | ATL | Waivers | 7.9 | 8.0 | ~8.3 | 8.3 | 11 | 73% | 0 of 4 |
 | TE | Pat Freiermuth | PIT | Waivers | 7.6 | 7.9 | ~7.9 | 7.9 | 9 | 38% | 0 of 4 |
-| TE | Dallas Goedert | PHI | Waivers, Doubtful | 6.9 | 7.4 | ~8.3 | 8.3 | 10 | 58% | 0 of 4 |
+| TE | Brenton Strange | JAX | Waivers | 6.7 | 7.8 | ~7.2 | 7.2 | 7 | 46% | 0 of 4 |
 | DT | Jeffery Simmons | CHI | Waivers | 10.6 | 10.3 | ~9.7 | 9.7 | 10 | 61% | 0 of 4 |
 | DT | Tommy Togiai | HOU | Waivers | 9.8 | 9.5 | ~9.4 | 9.4 | 8 | 19% | 0 of 4 |
 | DT | Quinnen Williams | DAL | Waivers | 9.7 | 9.6 | ~8.7 | 8.7 | 14 | 31% | 0 of 4 |
@@ -96,9 +95,9 @@ _Would start = weeks he'd make your best lineup if you added him._
 | Team | Record | Proj. wins | Playoffs | Title |
 |---|---|---:|---:|---:|
 | C-Hawks | 9-5 | 9.0 | 100.0% | 28.1% |
-| **Elliott Eats Everyone** | 8-6 | 8.0 | 100.0% | 25.6% |
-| Team Leigh | 10-4 | 10.0 | 100.0% | 25.4% |
-| Kat's Top-Notch Team | 10-4 | 10.0 | 100.0% | 21.0% |
+| Team Leigh | 10-4 | 10.0 | 100.0% | 25.3% |
+| **Elliott Eats Everyone** | 8-6 | 8.0 | 100.0% | 24.5% |
+| Kat's Top-Notch Team | 10-4 | 10.0 | 100.0% | 22.2% |
 | Marcus's Magnificent Team | 4-10 | 4.0 | 100.0% | 0.0% |
 | Alexandra's Halftime Show  | 5-9 | 5.0 | 100.0% | 0.0% |
 | The (Jordan) Love Train | 7-7 | 7.0 | 100.0% | 0.0% |
