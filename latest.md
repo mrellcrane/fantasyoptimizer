@@ -45,8 +45,8 @@ _Alternatives, best first (at most two per position). Suggestions only: the bot 
 |---|---|---|---|---:|---:|---|
 | Jeremiah Trotter Jr. (LB) | Dominic Zvada (K) | Waiver | 1 of 4 (wk 16) | +1.8 | +0.2% | Small gain: optional (the bot won't make it) |
 | Chargers D/ST (D/ST) | Buccaneers D/ST (D/ST) | Free agent | 1 of 4 (wk 16) | +0.6 | +0.1% | Next week's stream: make it after Buccaneers D/ST plays this week |
-| Jack Fox (P) | Dominic Zvada (K) | Free agent | 1 of 4 (wk 15) | +0.2 | +0.1% | Only fills wk 15: add it that week |
-| Cairo Santos (K) | Dominic Zvada (K) | Free agent | 1 of 4 (wk 16) | +0.2 | +0.1% | Only fills wk 16: add it that week |
+| Jack Fox (P) | Dominic Zvada (K) | Free agent | 1 of 4 (wk 15) | +0.2 | +0.0% | Only fills wk 15: add it that week |
+| Cairo Santos (K) | Dominic Zvada (K) | Free agent | 1 of 4 (wk 16) | +0.2 | +0.0% | Only fills wk 16: add it that week |
 
 ## Best available players (top 3 per position)
 
@@ -54,28 +54,28 @@ _Would start = weeks he'd make your best lineup if you added him._
 
 | Pos | Player | NFL | Status | Wk 15 | Wk 16 | Wk 17 | ROS/gm | Bye | Rostered | Would start |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|---|
-| QB | Baker Mayfield | TB | FA | 18.0 | 16.8 | ~15.0 | 15.0 | 10 | 33% | 0 of 4 |
-| QB | Geno Smith | NYJ | FA | 17.1 | 15.6 | ~14.1 | 14.1 | 13 | 14% | 0 of 4 |
+| QB | Baker Mayfield | TB | FA | 18.0 | 16.8 | ~15.0 | 15.0 | 10 | 34% | 0 of 4 |
+| QB | Geno Smith | NYJ | FA | 17.1 | 15.6 | ~14.1 | 14.1 | 13 | 15% | 0 of 4 |
 | QB | Justin Herbert | LAC | FA | 14.2 | 16.1 | ~14.0 | 14.0 | 7 | 33% | 0 of 4 |
-| RB | RJ Harvey | DEN | FA | 12.1 | 11.1 | ~10.8 | 10.8 | 10 | 70% | 0 of 4 |
+| RB | RJ Harvey | DEN | FA | 12.1 | 11.1 | ~10.8 | 10.8 | 10 | 71% | 0 of 4 |
 | RB | Braelon Allen | NYJ | FA | 11.0 | 10.5 | ~8.9 | 8.9 | 13 | 62% | 0 of 4 |
 | RB | Jordan Mason | MIN | FA | 9.0 | 9.0 | ~8.4 | 8.4 | 6 | 64% | 0 of 4 |
 | WR | DK Metcalf | PIT | FA | 11.4 | 11.8 | ~10.3 | 10.3 | 9 | 84% | 0 of 4 |
 | WR | Khalil Shakir | BUF | FA | 11.5 | 11.0 | ~10.2 | 10.2 | 7 | 72% | 0 of 4 |
 | WR | Jakobi Meyers | JAX | FA | 10.3 | 12.0 | ~9.9 | 9.9 | 7 | 82% | 0 of 4 |
 | TE | Dalton Kincaid | BUF | Waivers | 7.8 | 7.5 | ~8.6 | 8.6 | 7 | 77% | 0 of 4 |
-| TE | Kyle Pitts Sr. | ATL | FA | 7.9 | 8.0 | ~8.3 | 8.3 | 11 | 73% | 0 of 4 |
 | TE | Pat Freiermuth | PIT | FA | 7.6 | 7.9 | ~7.9 | 7.9 | 9 | 40% | 0 of 4 |
+| TE | Kyle Pitts Sr. | ATL | FA, Questionable | 7.9 | 8.0 | ~8.3 | 8.3 | 11 | 73% | 0 of 4 |
 | DT | Jeffery Simmons | CHI | FA | 10.6 | 10.3 | ~9.7 | 9.7 | 10 | 61% | 0 of 4 |
 | DT | Tommy Togiai | HOU | FA | 9.8 | 9.5 | ~9.4 | 9.4 | 8 | 19% | 0 of 4 |
 | DT | Quinnen Williams | DAL | FA | 9.7 | 9.6 | ~8.7 | 8.7 | 14 | 33% | 0 of 4 |
 | DE | David Bailey | NYJ | FA | 10.3 | 10.2 | ~8.9 | 8.9 | 13 | 48% | 0 of 4 |
-| DE | Will Anderson Jr. | HOU | FA | 10.1 | 9.9 | ~8.8 | 8.8 | 8 | 63% | 0 of 4 |
+| DE | Will Anderson Jr. | HOU | FA | 10.1 | 9.9 | ~8.8 | 8.8 | 8 | 62% | 0 of 4 |
 | DE | Byron Young | LAR | FA | 9.3 | 9.0 | ~8.0 | 8.0 | 11 | 24% | 0 of 4 |
 | LB | Payton Wilson | PIT | FA | 18.8 | 19.6 | ~17.4 | 17.4 | 9 | 39% | 0 of 4 |
 | LB | Drue Tranquill | KC | FA | 18.7 | 19.2 | ~16.3 | 16.3 | 5 | 14% | 0 of 4 |
 | LB | Cedric Gray | TEN | FA | 19.6 | 19.8 | ~15.5 | 15.5 | 9 | 44% | 1 of 4 (wk 16) |
-| CB | Quentin Lake | LAR | FA | 15.6 | 15.2 | ~14.1 | 14.1 | 11 | 52% | 0 of 4 |
+| CB | Quentin Lake | LAR | FA | 15.6 | 15.2 | ~14.1 | 14.1 | 11 | 53% | 0 of 4 |
 | CB | Kamari Lassiter | HOU | FA | 12.7 | 12.5 | ~11.6 | 11.6 | 8 | 36% | 0 of 4 |
 | CB | Amik Robertson | WSH | FA | 12.5 | 12.7 | ~11.4 | 11.4 | 7 | 11% | 0 of 4 |
 | S | Dane Belton | NYJ | FA | 15.7 | 15.5 | ~14.9 | 14.9 | 13 | 33% | 0 of 4 |
@@ -95,10 +95,10 @@ _Would start = weeks he'd make your best lineup if you added him._
 
 | Team | Record | Proj. wins | Playoffs | Title |
 |---|---|---:|---:|---:|
-| C-Hawks | 9-5 | 9.0 | 100.0% | 28.7% |
+| C-Hawks | 9-5 | 9.0 | 100.0% | 29.1% |
 | **Elliott Eats Everyone** | 8-6 | 8.0 | 100.0% | 24.9% |
-| Team Leigh | 10-4 | 10.0 | 100.0% | 23.3% |
-| Kat's Top-Notch Team | 10-4 | 10.0 | 100.0% | 23.1% |
+| Kat's Top-Notch Team | 10-4 | 10.0 | 100.0% | 23.2% |
+| Team Leigh | 10-4 | 10.0 | 100.0% | 22.7% |
 | Marcus's Magnificent Team | 4-10 | 4.0 | 100.0% | 0.0% |
 | Alexandra's Halftime Show  | 5-9 | 5.0 | 100.0% | 0.0% |
 | The (Jordan) Love Train | 7-7 | 7.0 | 100.0% | 0.0% |
