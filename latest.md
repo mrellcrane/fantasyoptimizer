@@ -6,38 +6,35 @@
 
 ## Lineup check
 
-**Week 16: swaps worth +11.8 projected points** (the bot already made them)
-- Start **Fernando Mendoza** (21.2) over **Anthony Richardson Sr.** (17.6)
-- Start **Travis Etienne Jr.** (14.9) over **DeVonta Smith** (10.1)
-- Start **Buccaneers D/ST** (6.9) over **Chiefs D/ST** (3.5)
+**Week 16:** your lineup is already your best one (167.0 projected points).
 
 **Week 17:** no byes or injuries among your starters.
 
 ## Moves
-- **SENT** Lineup (+11.8 projected pts this week): start Fernando Mendoza over Anthony Richardson Sr.; start Travis Etienne Jr. over DeVonta Smith; start Buccaneers D/ST over Chiefs D/ST; move Christian Watson to WR (EXECUTED)
+- None today. Nothing cleared the thresholds.
 
 ## Your roster
 
 | Slot | Player | NFL | Status | Wk 16 | Wk 17 | Wk 18 | ROS/gm | Bye |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| QB | Anthony Richardson Sr. (QB) | IND |  | 17.6 | 14.4 | ~12.5 | 12.5 | 13 |
+| QB | Fernando Mendoza (QB) | LV |  | 21.2 | 19.8 | ~14.5 | 14.5 | 13 |
 | RB | Ashton Jeanty (RB) | LV |  | 18.9 | 17.9 | ~16.0 | 16.0 | 13 |
 | RB | Jahmyr Gibbs (RB) | DET |  | 26.5 | 24.9 | ~24.2 | 24.2 | 6 |
-| WR | DeVonta Smith (WR) | PHI | Questionable | 15.1 | 15.4 | ~14.2 | 14.2 | 10 |
+| WR | Christian Watson (WR) | GB |  | 16.3 | 15.8 | ~14.2 | 14.2 | 11 |
 | WR | Travis Hunter (WR) | JAX |  | 15.1 | 14.1 | ~11.5 | 11.5 | 7 |
 | TE | Isaiah Likely (TE) | NYG |  | 13.9 | 15.6 | ~12.3 | 12.3 | 8 |
-| FLEX | Christian Watson (WR) | GB |  | 16.3 | 15.8 | ~14.2 | 14.2 | 11 |
+| FLEX | Travis Etienne Jr. (RB) | NO |  | 14.9 | 14.1 | ~12.5 | 12.5 | 8 |
 | DP | Jacob Rodriguez (LB) | MIA |  | 20.2 | 20.8 | ~18.2 | 18.2 | 6 |
-| D/ST | Chiefs D/ST (D/ST) | KC |  | 3.5 | 8.8 | ~5.2 | 5.2 | 5 |
+| D/ST | Buccaneers D/ST (D/ST) | TB |  | 6.9 | 4.3 | ~6.2 | 6.2 | 10 |
 | K | Will Reichard (K) | MIN |  | 9.3 | 9.1 | ~8.4 | 8.4 | 6 |
 | P | Tress Way (P) | WSH |  | 3.7 | 3.7 | ~2.8 | 2.8 | 7 |
+| BE | Anthony Richardson Sr. (QB) | IND |  | 17.6 | 14.4 | ~12.5 | 12.5 | 13 |
 | BE | Bo Nix (QB) | DEN |  | 17.1 | 16.7 | ~15.5 | 15.5 | 10 |
-| BE | Buccaneers D/ST (D/ST) | TB |  | 6.9 | 4.3 | ~6.2 | 6.2 | 10 |
+| BE | Chiefs D/ST (D/ST) | KC |  | 3.5 | 8.8 | ~5.2 | 5.2 | 5 |
+| BE | DeVonta Smith (WR) | PHI | Questionable | 15.1 | 15.4 | ~14.2 | 14.2 | 10 |
 | BE | Dominic Zvada (K) | NYG |  | 0.0 | 0.0 | ~8.5 | 8.5 | 8 |
 | BE | Drake Maye (QB) | NE | Out | 0.0 | 0.0 | ~18.4 | 18.4 | 11 |
-| BE | Fernando Mendoza (QB) | LV |  | 21.2 | 19.8 | ~14.5 | 14.5 | 13 |
 | BE | Jeremy Crawshaw (P) | DEN |  | 2.7 | 2.8 | ~2.5 | 2.5 | 10 |
-| BE | Travis Etienne Jr. (RB) | NO |  | 14.9 | 14.1 | ~12.5 | 12.5 | 8 |
 | IR | Davante Adams (WR) | LAR | Injury Reserve | 11.8 | 12.5 | ~0.0 | 12.5 | 11 |
 
 ## Best pickups
